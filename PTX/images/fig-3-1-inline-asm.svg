@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="380" viewBox="0 0 960 380" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="2.5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,5 L8,2.5 z" fill="#78909c"/>
+    </marker>
+    <style>
+      .panel { fill:#f5f5f5; stroke:#90a4ae; stroke-width:1.5; }
+      .title { font-size:18px; font-weight:bold; fill:#263238; }
+      .code { font-family:'Cascadia Code','Consolas',monospace; font-size:16px; fill:#102027; }
+      .label { font-size:14px; font-weight:bold; fill:#263238; }
+      .small { font-size:12px; fill:#455a64; }
+      .box { fill:#ffffff; stroke:#78909c; stroke-width:1.5; }
+      .blue { fill:#e3f2fd; stroke:#1565c0; }
+      .orange { fill:#fff3e0; stroke:#ef6c00; }
+      .green { fill:#e8f5e9; stroke:#2e7d32; }
+      .red { fill:#ffebee; stroke:#c62828; }
+      .line { stroke:#78909c; stroke-width:1.5; stroke-dasharray:4 4; fill:none; marker-end:url(#arrow); }
+    </style>
+  </defs>
+  <text x="480" y="30" text-anchor="middle" class="title">一条 asm() 语句的五个部件</text>
+
+  <rect x="30" y="58" width="900" height="62" rx="8" class="panel"/>
+  <text x="45" y="96" class="code">asm volatile("add.s32 %0, %1, %2;" : "=r"(c) : "r"(a), "r"(b) : "memory");</text>
+
+  <rect x="40" y="175" width="150" height="76" rx="8" class="box blue"/>
+  <text x="115" y="202" text-anchor="middle" class="label">asm volatile</text>
+  <text x="115" y="224" text-anchor="middle" class="small">语句 + 易失性</text>
+  <text x="115" y="242" text-anchor="middle" class="small">防止被删除/移动</text>
+
+  <rect x="205" y="175" width="220" height="76" rx="8" class="box orange"/>
+  <text x="315" y="202" text-anchor="middle" class="label">"add.s32 …"</text>
+  <text x="315" y="224" text-anchor="middle" class="small">模板：PTX 文本</text>
+  <text x="315" y="242" text-anchor="middle" class="small">%0、%1… 是操作数占位</text>
+
+  <rect x="440" y="175" width="150" height="76" rx="8" class="box green"/>
+  <text x="515" y="202" text-anchor="middle" class="label">: "=r"(c)</text>
+  <text x="515" y="224" text-anchor="middle" class="small">输出：只写</text>
+  <text x="515" y="242" text-anchor="middle" class="small">C++ 变量 c</text>
+
+  <rect x="605" y="175" width="160" height="76" rx="8" class="box green"/>
+  <text x="685" y="202" text-anchor="middle" class="label">: "r"(a), "r"(b)</text>
+  <text x="685" y="224" text-anchor="middle" class="small">输入：只读</text>
+  <text x="685" y="242" text-anchor="middle" class="small">C++ 变量 a、b</text>
+
+  <rect x="780" y="175" width="140" height="76" rx="8" class="box red"/>
+  <text x="850" y="202" text-anchor="middle" class="label">: "memory"</text>
+  <text x="850" y="224" text-anchor="middle" class="small">clobber：内存副作用</text>
+  <text x="850" y="242" text-anchor="middle" class="small">告诉编译器不要跨越重排</text>
+
+  <line x1="115" y1="120" x2="115" y2="171" class="line"/>
+  <line x1="315" y1="120" x2="315" y2="171" class="line"/>
+  <line x1="515" y1="120" x2="515" y2="171" class="line"/>
+  <line x1="685" y1="120" x2="685" y2="171" class="line"/>
+  <line x1="850" y1="120" x2="850" y2="171" class="line"/>
+
+  <text x="30" y="300" class="small">说明：volatile 可省略，但涉及副作用时通常需要；clobber 为空时也要保留冒号。约束符的完整列表与语义以表2为准。</text>
+  <text x="30" y="326" class="small">若同一个操作数既要读又要写，用 "+r"（读写约束），不要既写 "=r" 又重复写输入；详见第6章。</text>
+  <text x="30" y="352" class="small">本图只展示语法结构，不代表这段 asm 在你的程序中一定需要 "memory"；是否加取决于它是否访问内存。</text>
+</svg>

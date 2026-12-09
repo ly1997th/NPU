@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="450" viewBox="0 0 960 450" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif">
+  <defs>
+    <style>
+      .box { fill:#ffffff; stroke:#37474f; stroke-width:2; }
+      .blue { fill:#e3f2fd; stroke:#1565c0; }
+      .orange { fill:#fff3e0; stroke:#ef6c00; }
+      .green { fill:#e8f5e9; stroke:#2e7d32; }
+      .gray { fill:#eceff1; stroke:#546e7a; }
+      .title { font-size:18px; font-weight:bold; fill:#263238; }
+      .mono { font-family:'Cascadia Code','Consolas',monospace; font-size:17px; font-weight:bold; fill:#263238; }
+      .label { font-size:13px; fill:#263238; }
+      .small { font-size:12px; fill:#455a64; }
+    </style>
+  </defs>
+  <text x="480" y="30" text-anchor="middle" class="title">PTX 常见状态空间与通用寻址：先按“谁能看见”分组</text>
+
+  <rect x="40" y="65" width="260" height="72" rx="9" class="box blue"/>
+  <text x="170" y="94" text-anchor="middle" class="mono">.reg</text>
+  <text x="170" y="118" text-anchor="middle" class="label">每线程虚拟寄存器</text>
+
+  <rect x="350" y="65" width="260" height="72" rx="9" class="box gray"/>
+  <text x="480" y="94" text-anchor="middle" class="mono">.const</text>
+  <text x="480" y="118" text-anchor="middle" class="label">常量内存（只读）</text>
+
+  <rect x="660" y="65" width="260" height="72" rx="9" class="box orange"/>
+  <text x="790" y="94" text-anchor="middle" class="mono">.param</text>
+  <text x="790" y="118" text-anchor="middle" class="label">kernel 参数</text>
+
+  <rect x="40" y="165" width="260" height="72" rx="9" class="box blue"/>
+  <text x="170" y="194" text-anchor="middle" class="mono">.sreg</text>
+  <text x="170" y="218" text-anchor="middle" class="label">特殊寄存器（只读为主）</text>
+
+  <rect x="350" y="165" width="260" height="72" rx="9" class="box orange"/>
+  <text x="480" y="194" text-anchor="middle" class="mono">.global</text>
+  <text x="480" y="218" text-anchor="middle" class="label">全局内存（所有线程可见）</text>
+
+  <rect x="660" y="165" width="260" height="72" rx="9" class="box gray"/>
+  <text x="790" y="194" text-anchor="middle" class="mono">.tex</text>
+  <text x="790" y="218" text-anchor="middle" class="label">纹理（已弃用）</text>
+
+  <rect x="40" y="265" width="260" height="72" rx="9" class="box blue"/>
+  <text x="170" y="294" text-anchor="middle" class="mono">.local</text>
+  <text x="170" y="318" text-anchor="middle" class="label">每线程本地内存</text>
+
+  <rect x="350" y="265" width="260" height="72" rx="9" class="box green"/>
+  <text x="480" y="294" text-anchor="middle" class="mono">.shared</text>
+  <text x="480" y="318" text-anchor="middle" class="label">每个 CTA 共享内存</text>
+
+  <rect x="660" y="265" width="260" height="72" rx="9" class="box gray"/>
+  <text x="790" y="294" text-anchor="middle" class="mono">.generic</text>
+  <text x="790" y="318" text-anchor="middle" class="label">通用寻址（非独立状态空间）</text>
+
+  <rect x="40" y="370" width="880" height="52" rx="8" class="box"/>
+  <text x="56" y="392" class="small">颜色仅用于本书分组：蓝 = 每线程；绿 = 每 CTA；橙 = 设备/启动相关；灰 = 特殊或通用。</text>
+  <text x="56" y="412" class="small">完整状态空间列表、可见性、默认对齐与指令限制，以表1第4章“State Spaces, Types, and Variables”为准。</text>
+
+  <text x="40" y="445" class="small">注意：.local 不是“本地缓存”，而是每线程的本地内存空间；它常与栈帧、寄存器溢出相关（见第7章）。</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="410" viewBox="0 0 960 410" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="2.5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,5 L8,2.5 z" fill="#78909c"/>
+    </marker>
+    <style>
+      .box { fill:#ffffff; stroke:#37474f; stroke-width:2; }
+      .blue { fill:#e3f2fd; stroke:#1565c0; }
+      .orange { fill:#fff3e0; stroke:#ef6c00; }
+      .green { fill:#e8f5e9; stroke:#2e7d32; }
+      .gray { fill:#eceff1; stroke:#546e7a; }
+      .title { font-size:18px; font-weight:bold; fill:#263238; }
+      .mono { font-family:'Cascadia Code','Consolas',monospace; font-size:16px; font-weight:bold; fill:#263238; }
+      .label { font-size:13px; fill:#263238; }
+      .small { font-size:12px; fill:#455a64; }
+      .line { stroke:#78909c; stroke-width:1.5; stroke-dasharray:5 4; fill:none; marker-end:url(#arrow); }
+    </style>
+  </defs>
+  <text x="480" y="30" text-anchor="middle" class="title">同一个“地址”在不同状态空间里含义不同</text>
+
+  <rect x="370" y="62" width="220" height="72" rx="9" class="box gray"/>
+  <text x="480" y="91" text-anchor="middle" class="mono">generic 地址</text>
+  <text x="480" y="115" text-anchor="middle" class="label">通用寻址：可指向多种空间</text>
+
+  <rect x="45" y="225" width="270" height="105" rx="9" class="box orange"/>
+  <text x="180" y="255" text-anchor="middle" class="mono">.global</text>
+  <text x="180" y="280" text-anchor="middle" class="label">全局内存：所有线程可见</text>
+  <text x="180" y="302" text-anchor="middle" class="small">ld.global / st.global</text>
+  <text x="180" y="320" text-anchor="middle" class="small">生命周期通常跨 kernel</text>
+
+  <rect x="345" y="225" width="270" height="105" rx="9" class="box green"/>
+  <text x="480" y="255" text-anchor="middle" class="mono">.shared</text>
+  <text x="480" y="280" text-anchor="middle" class="label">每个 CTA 共享</text>
+  <text x="480" y="302" text-anchor="middle" class="small">ld.shared / st.shared</text>
+  <text x="480" y="320" text-anchor="middle" class="small">常配合 bar.sync 做块内协作</text>
+
+  <rect x="645" y="225" width="270" height="105" rx="9" class="box blue"/>
+  <text x="780" y="255" text-anchor="middle" class="mono">.local</text>
+  <text x="780" y="280" text-anchor="middle" class="label">每线程本地内存</text>
+  <text x="780" y="302" text-anchor="middle" class="small">ld.local / st.local</text>
+  <text x="780" y="320" text-anchor="middle" class="small">常与栈帧、寄存器溢出相关</text>
+
+  <line x1="410" y1="138" x2="210" y2="221" class="line"/>
+  <line x1="480" y1="138" x2="480" y2="221" class="line"/>
+  <line x1="550" y1="138" x2="750" y2="221" class="line"/>
+
+  <text x="245" y="180" class="small">可能指向</text>
+  <text x="492" y="180" class="small">可能指向</text>
+  <text x="700" y="180" class="small">可能指向</text>
+
+  <text x="45" y="370" class="small">跨状态空间的地址转换常用 cvta 指令；具体语法、可见性与内存序规则以表1第4章及相关指令页为准。</text>
+  <text x="45" y="392" class="small">不要把 C++ 指针直接当成“必然是 global 地址”：泛型指针可能需要先转换到目标状态空间。</text>
+</svg>

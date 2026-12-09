@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="560" viewBox="0 0 1100 560">
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+    <path d="M0,0 L0,6 L9,3 z" fill="#5F6368"/>
+  </marker>
+</defs>
+<rect width="1100" height="560" fill="#FFFFFF"/>
+<text x="60" y="52.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="26" fill="#202124" text-anchor="start" style="font-weight:700;opacity:1">C++ 与 IR：同一指令的两个接口面</text>
+<text x="60" y="92.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#5F6368" text-anchor="start" style="opacity:1">C++ 推断执行域；IR 显式标记 cube/vector。</text>
+<rect x="80" y="140" width="340" height="300" rx="12" fill="#E6F4EA" stroke="#137333" stroke-width="2"/>
+<text x="250.0" y="255.05" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">C++ 接口</text>
+<text x="250.0" y="275.3" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1"></text>
+<text x="250.0" y="295.55" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">TMUL(dst, src0, src1)</text>
+<text x="250.0" y="315.8" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">Tile&lt;&gt; / GlobalTensor&lt;&gt;</text>
+<text x="250.0" y="336.05" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">返回 RecordEvent</text>
+<rect x="680" y="140" width="340" height="300" rx="12" fill="#E8F0FE" stroke="#1A73E8" stroke-width="2"/>
+<text x="850.0" y="255.05" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">IR 操作</text>
+<text x="850.0" y="275.3" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1"></text>
+<text x="850.0" y="295.55" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">pto.tmul ins(...) outs(...)</text>
+<text x="850.0" y="315.8" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">!pto.tile_buf&lt;...&gt;</text>
+<text x="850.0" y="336.05" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">DPS：结果写入 outs()</text>
+<line x1="420" y1="220" x2="680" y2="220" stroke="#5F6368" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="550.0" y="212.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="12" fill="#5F6368" text-anchor="middle" style="opacity:1">大小写 + pto. 前缀</text>
+<line x1="680" y1="360" x2="420" y2="360" stroke="#5F6368" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="550.0" y="352.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="12" fill="#5F6368" text-anchor="middle" style="opacity:1">同一套架构语义</text>
+<text x="550" y="500.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="14" fill="#202124" text-anchor="middle" style="opacity:1">差异在接口形态与承载方式，不在有效区域内的行为定义</text>
+<text x="60" y="538.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="12" fill="#80868B" text-anchor="start" style="opacity:1">示意图，非规范；用于建立直觉，不替代文字说明。</text>
+</svg>

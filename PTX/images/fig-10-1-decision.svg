@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="500" viewBox="0 0 960 500" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="2.5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,5 L8,2.5 z" fill="#78909c"/>
+    </marker>
+    <style>
+      .box { fill:#ffffff; stroke:#37474f; stroke-width:2; }
+      .blue { fill:#e3f2fd; stroke:#1565c0; }
+      .orange { fill:#fff3e0; stroke:#ef6c00; }
+      .green { fill:#e8f5e9; stroke:#2e7d32; }
+      .red { fill:#ffebee; stroke:#c62828; }
+      .gray { fill:#eceff1; stroke:#546e7a; }
+      .title { font-size:18px; font-weight:bold; fill:#263238; }
+      .label { font-size:14px; fill:#263238; }
+      .small { font-size:12px; fill:#455a64; }
+      .arrow { stroke:#78909c; stroke-width:1.6; fill:none; marker-end:url(#arrow); }
+      .dash { stroke:#c62828; stroke-width:1.6; stroke-dasharray:5 4; fill:none; marker-end:url(#arrow); }
+    </style>
+  </defs>
+  <text x="480" y="30" text-anchor="middle" class="title">工程决策树：先问“是否真的需要 PTX”，再问“需要到什么程度”</text>
+
+  <rect x="350" y="55" width="260" height="62" rx="9" class="box blue"/>
+  <text x="480" y="80" text-anchor="middle" class="label">需要 GPU 特殊能力？</text>
+  <text x="480" y="101" text-anchor="middle" class="small">先看现有库/编译器能否做到</text>
+
+  <rect x="60" y="165" width="280" height="75" rx="9" class="box green"/>
+  <text x="200" y="192" text-anchor="middle" class="label">否：优先 C++ / 库 / 编译器优化</text>
+  <text x="200" y="214" text-anchor="middle" class="small">可维护性最好，通常是默认答案</text>
+
+  <rect x="610" y="165" width="300" height="75" rx="9" class="box blue"/>
+  <text x="760" y="192" text-anchor="middle" class="label">是：有稳定的高层封装？</text>
+  <text x="760" y="214" text-anchor="middle" class="small">intrinsics、cuda::ptx 等</text>
+
+  <rect x="610" y="285" width="300" height="75" rx="9" class="box green"/>
+  <text x="760" y="312" text-anchor="middle" class="label">有：使用 intrinsics / cuda::ptx</text>
+  <text x="760" y="334" text-anchor="middle" class="small">比裸 asm 更易读、易维护</text>
+
+  <rect x="300" y="285" width="260" height="75" rx="9" class="box orange"/>
+  <text x="430" y="312" text-anchor="middle" class="label">没有：inline PTX</text>
+  <text x="430" y="334" text-anchor="middle" class="small">首选手写方式，嵌入 C++ 使用</text>
+
+  <rect x="300" y="405" width="360" height="65" rx="9" class="box red"/>
+  <text x="480" y="430" text-anchor="middle" class="label">必须独立模块/自定义编译流程？</text>
+  <text x="480" y="451" text-anchor="middle" class="small">独立 PTX + ptxas / PTX Compiler API</text>
+
+  <line x1="400" y1="117" x2="215" y2="161" class="arrow"/>
+  <text x="280" y="140" class="small">否</text>
+  <line x1="560" y1="117" x2="745" y2="161" class="arrow"/>
+  <text x="668" y="140" class="small">是</text>
+  <line x1="760" y1="240" x2="760" y2="281" class="arrow"/>
+  <text x="772" y="265" class="small">有</text>
+  <line x1="610" y1="225" x2="480" y2="281" class="arrow"/>
+  <text x="520" y="250" class="small">没有</text>
+  <line x1="430" y1="360" x2="470" y2="401" class="arrow"/>
+  <text x="405" y="385" class="small">需要</text>
+
+  <rect x="60" y="405" width="210" height="65" rx="9" class="box gray" stroke-dasharray="5 4"/>
+  <text x="165" y="430" text-anchor="middle" class="label">先 profile</text>
+  <text x="165" y="451" text-anchor="middle" class="small">没有数据就不要手写</text>
+
+  <text x="300" y="490" class="small">手写 PTX 是最后手段：先 profile、做 A/B、保留回退路径，并记录版本与架构。</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="560" viewBox="0 0 1100 560">
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+    <path d="M0,0 L0,6 L9,3 z" fill="#5F6368"/>
+  </marker>
+</defs>
+<rect width="1100" height="560" fill="#FFFFFF"/>
+<text x="60" y="52.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="26" fill="#202124" text-anchor="start" style="font-weight:700;opacity:1">TADD：从使用到契约的三层阅读</text>
+<text x="60" y="92.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#5F6368" text-anchor="start" style="opacity:1">不要把 C++ 函数当成机器指令；不要把 LIB 的类型列表当成架构全集。</text>
+<rect x="70" y="140" width="250" height="300" rx="12" fill="#E6F4EA" stroke="#137333" stroke-width="2"/>
+<text x="195.0" y="245.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">LIB 实现页</text>
+<text x="195.0" y="265.25" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1"></text>
+<text x="195.0" y="285.5" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">C++ 签名</text>
+<text x="195.0" y="305.75" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">A2/A3 / 950 / CPU_SIM</text>
+<text x="195.0" y="326.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">实现检查</text>
+<text x="195.0" y="346.25" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">示例</text>
+<rect x="430" y="140" width="250" height="300" rx="12" fill="#E8F0FE" stroke="#1A73E8" stroke-width="2"/>
+<text x="555.0" y="245.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">MIRROR 镜像</text>
+<text x="555.0" y="265.25" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1"></text>
+<text x="555.0" y="285.5" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">selector 编码</text>
+<text x="555.0" y="305.75" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">接受类型集合</text>
+<text x="555.0" y="326.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">填充 / 故障</text>
+<text x="555.0" y="346.25" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">别名 / 无 GM 效果</text>
+<rect x="790" y="140" width="250" height="300" rx="12" fill="#F3E8FD" stroke="#7627BB" stroke-width="2"/>
+<text x="915.0" y="245.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">ASL 规范</text>
+<text x="915.0" y="265.25" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1"></text>
+<text x="915.0" y="285.5" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">NDF MUST 语句</text>
+<text x="915.0" y="305.75" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">DataType 合法性</text>
+<text x="915.0" y="326.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">Block 组成</text>
+<text x="915.0" y="346.25" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">最终语义权威</text>
+<line x1="320" y1="250" x2="430" y2="250" stroke="#5F6368" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="375.0" y="242.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="12" fill="#5F6368" text-anchor="middle" style="opacity:1">溯源</text>
+<line x1="680" y1="250" x2="790" y2="250" stroke="#5F6368" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="735.0" y="242.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="12" fill="#5F6368" text-anchor="middle" style="opacity:1">溯源</text>
+<text x="550" y="500.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="opacity:1">使用查 LIB；代际查 LIB/COMMUNITY；契约查 MIRROR/ASL</text>
+<text x="60" y="538.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="12" fill="#80868B" text-anchor="start" style="opacity:1">示意图，非规范；用于建立直觉，不替代文字说明。</text>
+</svg>

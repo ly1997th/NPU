@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="560" viewBox="0 0 1100 560">
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+    <path d="M0,0 L0,6 L9,3 z" fill="#5F6368"/>
+  </marker>
+</defs>
+<rect width="1100" height="560" fill="#FFFFFF"/>
+<text x="60" y="52.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="26" fill="#202124" text-anchor="start" style="font-weight:700;opacity:1">硬件代际约束：架构集合与实现检查</text>
+<text x="60" y="92.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#5F6368" text-anchor="start" style="opacity:1">支持/不支持与语义差异是两回事；未覆盖的代际写“本地材料未覆盖”。</text>
+<rect x="70" y="140" width="300" height="230" rx="12" fill="#E8F0FE" stroke="#1A73E8" stroke-width="2"/>
+<text x="220.0" y="222.38" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="14" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">Atlas A2/A3</text>
+<text x="220.0" y="241.28" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="14" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1"></text>
+<text x="220.0" y="260.18" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="14" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">TADD: int32/int16/half/float</text>
+<text x="220.0" y="279.08" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="14" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">TSHRS: i16/i32</text>
+<text x="220.0" y="297.98" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="14" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">TMATMUL: 4 组三元组</text>
+<rect x="400" y="140" width="300" height="230" rx="12" fill="#E6F4EA" stroke="#137333" stroke-width="2"/>
+<text x="550.0" y="222.38" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="14" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">Ascend 950PR/950DT</text>
+<text x="550.0" y="241.28" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="14" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1"></text>
+<text x="550.0" y="260.18" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="14" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">TADD: 更多整型/bf16</text>
+<text x="550.0" y="279.08" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="14" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">TSHRS: i8/i16/i32</text>
+<text x="550.0" y="297.98" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="14" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">TMATMUL: int32/float 累加</text>
+<rect x="730" y="140" width="300" height="230" rx="12" fill="#FEF7E0" stroke="#B06000" stroke-width="2"/>
+<text x="880.0" y="222.38" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="14" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">A6</text>
+<text x="880.0" y="241.28" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="14" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1"></text>
+<text x="880.0" y="260.18" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="14" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">TSHRS: 同 950 类型</text>
+<text x="880.0" y="279.08" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="14" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">负标量反转方向</text>
+<text x="880.0" y="297.98" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="14" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">64 位移位量 &amp; 63</text>
+<rect x="120" y="430" width="860" height="70" rx="12" fill="#F1F3F4" stroke="#5F6368" stroke-width="2"/>
+<text x="550.0" y="460.2" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="opacity:1">上层：架构接受集合（MIRROR/ASL）</text>
+<text x="550.0" y="480.45" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="opacity:1">下层：具体实现检查（LIB）——不要把子集当全集</text>
+<text x="60" y="538.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="12" fill="#80868B" text-anchor="start" style="opacity:1">示意图，非规范；用于建立直觉，不替代文字说明。</text>
+</svg>

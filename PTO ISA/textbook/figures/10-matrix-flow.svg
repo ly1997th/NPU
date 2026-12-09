@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="520" viewBox="0 0 1100 520">
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+    <path d="M0,0 L0,6 L9,3 z" fill="#5F6368"/>
+  </marker>
+</defs>
+<rect width="1100" height="520" fill="#FFFFFF"/>
+<text x="60" y="52.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="26" fill="#202124" text-anchor="start" style="font-weight:700;opacity:1">矩阵计算的数据流</text>
+<text x="60" y="92.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#5F6368" text-anchor="start" style="opacity:1">GM → MAT → LEFT/RIGHT → CUBE → ACC → GM/VEC。</text>
+<rect x="60" y="140" width="170" height="70" rx="12" fill="#F1F3F4" stroke="#5F6368" stroke-width="2"/>
+<text x="145.0" y="180.6" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="16" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">GM</text>
+<rect x="290" y="140" width="170" height="70" rx="12" fill="#E8F0FE" stroke="#1A73E8" stroke-width="2"/>
+<text x="375.0" y="180.6" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="16" fill="#202124" text-anchor="middle" style="opacity:1">MAT (L1)</text>
+<rect x="290" y="300" width="170" height="70" rx="12" fill="#F3E8FD" stroke="#7627BB" stroke-width="2"/>
+<text x="375.0" y="330.52" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="14" fill="#202124" text-anchor="middle" style="opacity:1">LEFT / RIGHT</text>
+<text x="375.0" y="349.41999999999996" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="14" fill="#202124" text-anchor="middle" style="opacity:1">L0A / L0B</text>
+<rect x="540" y="220" width="160" height="70" rx="12" fill="#FEF7E0" stroke="#B06000" stroke-width="2"/>
+<text x="620.0" y="249.88" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="16" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">CUBE</text>
+<text x="620.0" y="271.48" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="16" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">矩阵计算</text>
+<rect x="780" y="140" width="170" height="70" rx="12" fill="#E6F4EA" stroke="#137333" stroke-width="2"/>
+<text x="865.0" y="180.6" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="16" fill="#202124" text-anchor="middle" style="opacity:1">ACC (L0C)</text>
+<rect x="780" y="300" width="170" height="70" rx="12" fill="#F1F3F4" stroke="#5F6368" stroke-width="2"/>
+<text x="865.0" y="340.6" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="16" fill="#202124" text-anchor="middle" style="opacity:1">GM / VEC</text>
+<line x1="230" y1="175" x2="290" y2="175" stroke="#5F6368" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="260.0" y="167.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="12" fill="#5F6368" text-anchor="middle" style="opacity:1">TLOAD</text>
+<line x1="375" y1="210" x2="375" y2="300" stroke="#5F6368" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="375.0" y="247.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="12" fill="#5F6368" text-anchor="middle" style="opacity:1">搬运</text>
+<line x1="460" y1="335" x2="540" y2="275" stroke="#5F6368" stroke-width="2.2" marker-end="url(#arrow)"/>
+<line x1="700" y1="255" x2="780" y2="200" stroke="#5F6368" stroke-width="2.2" marker-end="url(#arrow)"/>
+<line x1="865" y1="210" x2="865" y2="300" stroke="#5F6368" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="865.0" y="247.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="12" fill="#5F6368" text-anchor="middle" style="opacity:1">TSTORE</text>
+<text x="550" y="430.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="14" fill="#202124" text-anchor="middle" style="opacity:1">数据流路径必须与本地存储域匹配；布局/位置是合法性的一部分</text>
+<text x="60" y="498.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="12" fill="#80868B" text-anchor="start" style="opacity:1">示意图，非规范；用于建立直觉，不替代文字说明。</text>
+</svg>

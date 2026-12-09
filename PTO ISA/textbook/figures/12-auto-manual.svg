@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="580" viewBox="0 0 1100 580">
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+    <path d="M0,0 L0,6 L9,3 z" fill="#5F6368"/>
+  </marker>
+</defs>
+<rect width="1100" height="580" fill="#FFFFFF"/>
+<text x="60" y="52.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="26" fill="#202124" text-anchor="start" style="font-weight:700;opacity:1">Auto 与 Manual：两种风格，同一套规则</text>
+<text x="60" y="92.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#5F6368" text-anchor="start" style="opacity:1">Auto 不是没有规则；Manual 不是绕过规则。</text>
+<rect x="70" y="150" width="420" height="250" rx="12" fill="#E6F4EA" stroke="#137333" stroke-width="2"/>
+<text x="280.0" y="240.05" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">Auto</text>
+<text x="280.0" y="260.3" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1"></text>
+<text x="280.0" y="280.55" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">工具链推导放置/顺序/调度</text>
+<text x="280.0" y="300.8" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">生成代码保持 VISA 语义</text>
+<text x="280.0" y="321.05" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">用户表达数据流与依赖</text>
+<rect x="610" y="150" width="420" height="250" rx="12" fill="#FEF7E0" stroke="#B06000" stroke-width="2"/>
+<text x="820.0" y="240.05" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">Manual</text>
+<text x="820.0" y="260.3" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1"></text>
+<text x="820.0" y="280.55" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">程序员显式控制放置/同步</text>
+<text x="820.0" y="300.8" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">显式依赖与顺序点必须保留</text>
+<text x="820.0" y="321.05" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">非法配置确定性失败</text>
+<rect x="210" y="450" width="680" height="70" rx="12" fill="#E8F0FE" stroke="#1A73E8" stroke-width="2"/>
+<text x="550.0" y="490.25" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="opacity:1">共同规则：虚拟 ISA 语义 · 合法性边界 · 同步与可见性</text>
+<line x1="530" y1="260" x2="580" y2="260" stroke="#5F6368" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="555.0" y="252.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="12" fill="#5F6368" text-anchor="middle" style="opacity:1">同一执行模型</text>
+<text x="60" y="558.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="12" fill="#80868B" text-anchor="start" style="opacity:1">示意图，非规范；用于建立直觉，不替代文字说明。</text>
+</svg>

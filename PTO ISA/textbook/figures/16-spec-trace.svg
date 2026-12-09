@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="520" viewBox="0 0 1100 520">
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+    <path d="M0,0 L0,6 L9,3 z" fill="#5F6368"/>
+  </marker>
+</defs>
+<rect width="1100" height="520" fill="#FFFFFF"/>
+<text x="60" y="52.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="26" fill="#202124" text-anchor="start" style="font-weight:700;opacity:1">规范溯源：LIB → MIRROR → ASL</text>
+<text x="60" y="92.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#5F6368" text-anchor="start" style="opacity:1">每一条架构断言最终都要落到 ASL/NDF。</text>
+<rect x="60" y="180" width="260" height="160" rx="12" fill="#E6F4EA" stroke="#137333" stroke-width="2"/>
+<text x="190.0" y="255.2" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">LIB 使用页</text>
+<text x="190.0" y="275.45" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">C++ 签名 / 约束 / 示例</text>
+<rect x="420" y="180" width="260" height="160" rx="12" fill="#E8F0FE" stroke="#1A73E8" stroke-width="2"/>
+<text x="550.0" y="245.15" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">MIRROR 镜像</text>
+<text x="550.0" y="265.4" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">GENERATED FROM</text>
+<text x="550.0" y="285.65" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">Reader guide（非规范）</text>
+<rect x="780" y="180" width="260" height="160" rx="12" fill="#F3E8FD" stroke="#7627BB" stroke-width="2"/>
+<text x="910.0" y="245.15" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">ASL / NDF</text>
+<text x="910.0" y="265.4" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">MUST 语句</text>
+<text x="910.0" y="285.65" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">最终语义权威</text>
+<line x1="320" y1="260" x2="420" y2="260" stroke="#5F6368" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="370.0" y="252.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="12" fill="#5F6368" text-anchor="middle" style="opacity:1">找契约</text>
+<line x1="680" y1="260" x2="780" y2="260" stroke="#5F6368" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="730.0" y="252.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="12" fill="#5F6368" text-anchor="middle" style="opacity:1">读 MUST</text>
+<text x="550" y="420.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="opacity:1">顺序：先会用，再找镜像，最后读 ASL</text>
+<text x="550" y="455.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="14" fill="#5F6368" text-anchor="middle" style="opacity:1">不要把 Reader guide 当规范；不要从 ASL 入门</text>
+<text x="60" y="498.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="12" fill="#80868B" text-anchor="start" style="opacity:1">示意图，非规范；用于建立直觉，不替代文字说明。</text>
+</svg>

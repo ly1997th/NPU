@@ -1,10 +1,26 @@
 /*
 !/.gitignore
+!/README.md
 !/张量计算精度实验/
+!/PTX/
+!/RISC-V/
+!/PTO ISA/
 
+# 外部下载或 clone 的材料
+/PTX/materials/
+/RISC-V/materials/
+/PTO ISA/cann-920-pto-isa/
+/PTO ISA/linxisa/
+/PTO ISA/pto-isa-v9.2.2/
+/PTO ISA/pto-spec-v0.59.1.0/
+
+# 结果、缓存与临时文件
 /张量计算精度实验/results/
 /张量计算精度实验/temp/
 /张量计算精度实验/**/__pycache__/
 /张量计算精度实验/**/*.pyc
 /张量计算精度实验/**/.DS_Store
+**/__pycache__/
+**/*.pyc
+**/.DS_Store
 /temp/

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="560" viewBox="0 0 1100 560">
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+    <path d="M0,0 L0,6 L9,3 z" fill="#5F6368"/>
+  </marker>
+</defs>
+<rect width="1100" height="560" fill="#FFFFFF"/>
+<text x="60" y="52.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="26" fill="#202124" text-anchor="start" style="font-weight:700;opacity:1">物理形状、有效形状与填充</text>
+<text x="60" y="92.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#5F6368" text-anchor="start" style="opacity:1">有效区域不是建议，而是合法性的一部分。</text>
+<text x="350" y="125.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="16" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">物理形状 8 × 6</text>
+<rect x="180" y="150" width="42" height="42" fill="#E6F4EA" stroke="#137333" stroke-width="1.5"/>
+<rect x="222" y="150" width="42" height="42" fill="#E6F4EA" stroke="#137333" stroke-width="1.5"/>
+<rect x="264" y="150" width="42" height="42" fill="#E6F4EA" stroke="#137333" stroke-width="1.5"/>
+<rect x="306" y="150" width="42" height="42" fill="#E6F4EA" stroke="#137333" stroke-width="1.5"/>
+<rect x="348" y="150" width="42" height="42" fill="#E6F4EA" stroke="#137333" stroke-width="1.5"/>
+<rect x="390" y="150" width="42" height="42" fill="#E6F4EA" stroke="#137333" stroke-width="1.5"/>
+<rect x="432" y="150" width="42" height="42" fill="#E6F4EA" stroke="#137333" stroke-width="1.5"/>
+<rect x="474" y="150" width="42" height="42" fill="#F1F3F4" stroke="#9AA0A6" stroke-width="1.5"/>
+<rect x="180" y="192" width="42" height="42" fill="#E6F4EA" stroke="#137333" stroke-width="1.5"/>
+<rect x="222" y="192" width="42" height="42" fill="#E6F4EA" stroke="#137333" stroke-width="1.5"/>
+<rect x="264" y="192" width="42" height="42" fill="#E6F4EA" stroke="#137333" stroke-width="1.5"/>
+<rect x="306" y="192" width="42" height="42" fill="#E6F4EA" stroke="#137333" stroke-width="1.5"/>
+<rect x="348" y="192" width="42" height="42" fill="#E6F4EA" stroke="#137333" stroke-width="1.5"/>
+<rect x="390" y="192" width="42" height="42" fill="#E6F4EA" stroke="#137333" stroke-width="1.5"/>
+<rect x="432" y="192" width="42" height="42" fill="#E6F4EA" stroke="#137333" stroke-width="1.5"/>
+<rect x="474" y="192" width="42" height="42" fill="#F1F3F4" stroke="#9AA0A6" stroke-width="1.5"/>
+<rect x="180" y="234" width="42" height="42" fill="#E6F4EA" stroke="#137333" stroke-width="1.5"/>
+<rect x="222" y="234" width="42" height="42" fill="#E6F4EA" stroke="#137333" stroke-width="1.5"/>
+<rect x="264" y="234" width="42" height="42" fill="#E6F4EA" stroke="#137333" stroke-width="1.5"/>
+<rect x="306" y="234" width="42" height="42" fill="#E6F4EA" stroke="#137333" stroke-width="1.5"/>
+<rect x="348" y="234" width="42" height="42" fill="#E6F4EA" stroke="#137333" stroke-width="1.5"/>
+<rect x="390" y="234" width="42" height="42" fill="#E6F4EA" stroke="#137333" stroke-width="1.5"/>
+<rect x="432" y="234" width="42" height="42" fill="#E6F4EA" stroke="#137333" stroke-width="1.5"/>
+<rect x="474" y="234" width="42" height="42" fill="#F1F3F4" stroke="#9AA0A6" stroke-width="1.5"/>
+<rect x="180" y="276" width="42" height="42" fill="#E6F4EA" stroke="#137333" stroke-width="1.5"/>
+<rect x="222" y="276" width="42" height="42" fill="#E6F4EA" stroke="#137333" stroke-width="1.5"/>
+<rect x="264" y="276" width="42" height="42" fill="#E6F4EA" stroke="#137333" stroke-width="1.5"/>
+<rect x="306" y="276" width="42" height="42" fill="#E6F4EA" stroke="#137333" stroke-width="1.5"/>
+<rect x="348" y="276" width="42" height="42" fill="#E6F4EA" stroke="#137333" stroke-width="1.5"/>
+<rect x="390" y="276" width="42" height="42" fill="#E6F4EA" stroke="#137333" stroke-width="1.5"/>
+<rect x="432" y="276" width="42" height="42" fill="#E6F4EA" stroke="#137333" stroke-width="1.5"/>
+<rect x="474" y="276" width="42" height="42" fill="#F1F3F4" stroke="#9AA0A6" stroke-width="1.5"/>
+<rect x="180" y="318" width="42" height="42" fill="#E6F4EA" stroke="#137333" stroke-width="1.5"/>
+<rect x="222" y="318" width="42" height="42" fill="#E6F4EA" stroke="#137333" stroke-width="1.5"/>
+<rect x="264" y="318" width="42" height="42" fill="#E6F4EA" stroke="#137333" stroke-width="1.5"/>
+<rect x="306" y="318" width="42" height="42" fill="#E6F4EA" stroke="#137333" stroke-width="1.5"/>
+<rect x="348" y="318" width="42" height="42" fill="#E6F4EA" stroke="#137333" stroke-width="1.5"/>
+<rect x="390" y="318" width="42" height="42" fill="#E6F4EA" stroke="#137333" stroke-width="1.5"/>
+<rect x="432" y="318" width="42" height="42" fill="#E6F4EA" stroke="#137333" stroke-width="1.5"/>
+<rect x="474" y="318" width="42" height="42" fill="#F1F3F4" stroke="#9AA0A6" stroke-width="1.5"/>
+<rect x="180" y="360" width="42" height="42" fill="#F1F3F4" stroke="#9AA0A6" stroke-width="1.5"/>
+<rect x="222" y="360" width="42" height="42" fill="#F1F3F4" stroke="#9AA0A6" stroke-width="1.5"/>
+<rect x="264" y="360" width="42" height="42" fill="#F1F3F4" stroke="#9AA0A6" stroke-width="1.5"/>
+<rect x="306" y="360" width="42" height="42" fill="#F1F3F4" stroke="#9AA0A6" stroke-width="1.5"/>
+<rect x="348" y="360" width="42" height="42" fill="#F1F3F4" stroke="#9AA0A6" stroke-width="1.5"/>
+<rect x="390" y="360" width="42" height="42" fill="#F1F3F4" stroke="#9AA0A6" stroke-width="1.5"/>
+<rect x="432" y="360" width="42" height="42" fill="#F1F3F4" stroke="#9AA0A6" stroke-width="1.5"/>
+<rect x="474" y="360" width="42" height="42" fill="#F1F3F4" stroke="#9AA0A6" stroke-width="1.5"/>
+<text x="350" y="430.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="opacity:1">有效区域 7 × 5（绿色） · 有效区域外 13 格</text>
+<rect x="610" y="170" width="400" height="150" rx="12" fill="#FEF7E0" stroke="#B06000" stroke-width="2"/>
+<text x="810.0" y="230.15" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="opacity:1">有效区域内：语义有定义</text>
+<text x="810.0" y="250.4" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="opacity:1">有效区域外：默认未指定</text>
+<text x="810.0" y="270.65" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="opacity:1">除非指令声明 Zero / Max / Min 填充</text>
+<rect x="610" y="370" width="400" height="100" rx="12" fill="#E8F0FE" stroke="#1A73E8" stroke-width="2"/>
+<text x="810.0" y="415.2" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="opacity:1">物理形状决定存储与步长</text>
+<text x="810.0" y="435.45" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="opacity:1">有效形状决定算哪些元素</text>
+<text x="60" y="538.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="12" fill="#80868B" text-anchor="start" style="opacity:1">示意图，非规范；用于建立直觉，不替代文字说明。</text>
+</svg>

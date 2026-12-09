@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="580" viewBox="0 0 1100 580">
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+    <path d="M0,0 L0,6 L9,3 z" fill="#5F6368"/>
+  </marker>
+</defs>
+<rect width="1100" height="580" fill="#FFFFFF"/>
+<text x="60" y="52.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="26" fill="#202124" text-anchor="start" style="font-weight:700;opacity:1">核间通信与核内 CV Pipe</text>
+<text x="60" y="92.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#5F6368" text-anchor="start" style="opacity:1">先判断是核内还是核间、同步还是异步，再选原语。</text>
+<rect x="70" y="160" width="240" height="150" rx="12" fill="#E8F0FE" stroke="#1A73E8" stroke-width="2"/>
+<text x="190.0" y="219.16" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="16" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">本地 NPU</text>
+<text x="190.0" y="240.76" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="16" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">UB / Tile</text>
+<text x="190.0" y="262.36" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="16" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">GM</text>
+<rect x="790" y="160" width="240" height="150" rx="12" fill="#FEF7E0" stroke="#B06000" stroke-width="2"/>
+<text x="910.0" y="229.88" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="16" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">远端 NPU</text>
+<text x="910.0" y="251.48" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="16" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">GM</text>
+<rect x="390" y="150" width="300" height="70" rx="12" fill="#E6F4EA" stroke="#137333" stroke-width="2"/>
+<text x="540.0" y="180.2" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="opacity:1">TPUT / TGET</text>
+<text x="540.0" y="200.45" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="opacity:1">远程读写</text>
+<rect x="390" y="250" width="300" height="70" rx="12" fill="#F3E8FD" stroke="#7627BB" stroke-width="2"/>
+<text x="540.0" y="280.2" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="opacity:1">TBROADCAST / TREDUCE</text>
+<text x="540.0" y="300.45" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="opacity:1">集合通信</text>
+<rect x="390" y="350" width="300" height="70" rx="12" fill="#E4F7FB" stroke="#007B83" stroke-width="2"/>
+<text x="540.0" y="380.52" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="14" fill="#202124" text-anchor="middle" style="opacity:1">TGET_ASYNC / TPUT_ASYNC</text>
+<text x="540.0" y="399.41999999999996" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="14" fill="#202124" text-anchor="middle" style="opacity:1">异步 + AsyncSession</text>
+<line x1="310" y1="200" x2="390" y2="185" stroke="#5F6368" stroke-width="2.2" marker-end="url(#arrow)"/>
+<line x1="690" y1="185" x2="790" y2="200" stroke="#5F6368" stroke-width="2.2" marker-end="url(#arrow)"/>
+<line x1="310" y1="235" x2="390" y2="285" stroke="#5F6368" stroke-width="2.2" marker-end="url(#arrow)"/>
+<line x1="690" y1="285" x2="790" y2="235" stroke="#5F6368" stroke-width="2.2" marker-end="url(#arrow)"/>
+<rect x="390" y="460" width="300" height="60" rx="12" fill="#FCE8E6" stroke="#C5221F" stroke-width="2"/>
+<text x="540.0" y="494.9" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="14" fill="#202124" text-anchor="middle" style="opacity:1">CV Pipe：核内 Cube ↔ Vector</text>
+<text x="60" y="558.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="12" fill="#80868B" text-anchor="start" style="opacity:1">示意图，非规范；用于建立直觉，不替代文字说明。</text>
+</svg>

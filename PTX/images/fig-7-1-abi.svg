@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="2.5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,5 L8,2.5 z" fill="#78909c"/>
+    </marker>
+    <style>
+      .box { fill:#ffffff; stroke:#37474f; stroke-width:2; }
+      .blue { fill:#e3f2fd; stroke:#1565c0; }
+      .orange { fill:#fff3e0; stroke:#ef6c00; }
+      .green { fill:#e8f5e9; stroke:#2e7d32; }
+      .gray { fill:#eceff1; stroke:#546e7a; }
+      .title { font-size:18px; font-weight:bold; fill:#263238; }
+      .label { font-size:13px; fill:#263238; }
+      .small { font-size:12px; fill:#455a64; }
+      .mono { font-family:'Cascadia Code','Consolas',monospace; font-size:15px; font-weight:bold; fill:#263238; }
+      .arrow { stroke:#78909c; stroke-width:1.5; fill:none; marker-end:url(#arrow); }
+      .dash { stroke:#78909c; stroke-width:1.5; stroke-dasharray:5 4; fill:none; marker-end:url(#arrow); }
+    </style>
+  </defs>
+  <text x="480" y="30" text-anchor="middle" class="title">从 host 启动参数到线程栈帧：ABI 关心的事情</text>
+
+  <rect x="40" y="70" width="230" height="78" rx="9" class="box blue"/>
+  <text x="155" y="98" text-anchor="middle" class="label">Host 启动 kernel</text>
+  <text x="155" y="120" text-anchor="middle" class="small">指针、标量等参数</text>
+  <text x="155" y="138" text-anchor="middle" class="small">由 CUDA 运行时/驱动传递</text>
+
+  <rect x="40" y="190" width="230" height="70" rx="9" class="box orange"/>
+  <text x="155" y="218" text-anchor="middle" class="mono">.param</text>
+  <text x="155" y="242" text-anchor="middle" class="label">kernel 参数区</text>
+
+  <rect x="40" y="300" width="230" height="70" rx="9" class="box green"/>
+  <text x="155" y="328" text-anchor="middle" class="mono">ld.param</text>
+  <text x="155" y="352" text-anchor="middle" class="label">入口读取参数</text>
+
+  <line x1="155" y1="148" x2="155" y2="186" class="arrow"/>
+  <line x1="155" y1="260" x2="155" y2="296" class="arrow"/>
+  <text x="168" y="174" class="small">参数进入 .param 空间</text>
+  <text x="168" y="286" class="small">再装入寄存器或栈</text>
+
+  <rect x="520" y="65" width="400" height="305" rx="10" class="box gray"/>
+  <text x="720" y="95" text-anchor="middle" class="label">线程栈帧（概念示意）</text>
+
+  <rect x="550" y="115" width="340" height="40" rx="5" class="box"/>
+  <text x="720" y="140" text-anchor="middle" class="small">调用者帧 / 传入参数</text>
+  <rect x="550" y="160" width="340" height="40" rx="5" class="box"/>
+  <text x="720" y="185" text-anchor="middle" class="small">返回地址</text>
+  <rect x="550" y="205" width="340" height="40" rx="5" class="box"/>
+  <text x="720" y="230" text-anchor="middle" class="small">保存的寄存器 / 调用约定相关区域</text>
+  <rect x="550" y="250" width="340" height="40" rx="5" class="box"/>
+  <text x="720" y="275" text-anchor="middle" class="small">局部变量 / 寄存器溢出（spill）</text>
+  <rect x="550" y="295" width="340" height="40" rx="5" class="box"/>
+  <text x="720" y="320" text-anchor="middle" class="small">栈指针（具体方向/偏移以表3为准）</text>
+
+  <line x1="275" y1="335" x2="515" y2="300" class="dash"/>
+  <text x="285" y="322" class="small">参数与局部变量可能落在寄存器或栈上</text>
+
+  <text x="40" y="405" class="small">PTX ABI 定义数据表示、调用约定、栈帧、参数传递与 DWARF；具体布局、寄存器约定与对齐规则以表3为准。</text>
+  <text x="40" y="427" class="small">图中只表达“有这些概念”，不代表固定偏移；不同架构/版本可能不同，写互操作代码前必须查表3。</text>
+</svg>

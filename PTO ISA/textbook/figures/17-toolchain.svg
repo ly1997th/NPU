@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="560" viewBox="0 0 1100 560">
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+    <path d="M0,0 L0,6 L9,3 z" fill="#5F6368"/>
+  </marker>
+</defs>
+<rect width="1100" height="560" fill="#FFFFFF"/>
+<text x="60" y="52.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="26" fill="#202124" text-anchor="start" style="font-weight:700;opacity:1">从虚拟 ISA 到后端：表示、验证与画像</text>
+<text x="60" y="92.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#5F6368" text-anchor="start" style="opacity:1">层间转换必须保持架构可观察语义；无法无损保留时确定性失败。</text>
+<rect x="70" y="150" width="200" height="110" rx="12" fill="#F3E8FD" stroke="#7627BB" stroke-width="2"/>
+<text x="170.0" y="200.2" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">虚拟 ISA 语义</text>
+<text x="170.0" y="220.45" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">架构可见行为</text>
+<rect x="300" y="150" width="200" height="110" rx="12" fill="#E8F0FE" stroke="#1A73E8" stroke-width="2"/>
+<text x="400.0" y="200.2" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">PTO IR / AS</text>
+<text x="400.0" y="220.45" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">结构化、强类型、可验证</text>
+<rect x="530" y="150" width="200" height="110" rx="12" fill="#E6F4EA" stroke="#137333" stroke-width="2"/>
+<text x="630.0" y="200.2" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">字节码</text>
+<text x="630.0" y="220.45" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">序列化交换形态</text>
+<rect x="760" y="150" width="200" height="110" rx="12" fill="#FEF7E0" stroke="#B06000" stroke-width="2"/>
+<text x="860.0" y="200.2" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">后端降层</text>
+<text x="860.0" y="220.45" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">目标合法化与代码生成</text>
+<line x1="270" y1="205" x2="300" y2="205" stroke="#5F6368" stroke-width="2.2" marker-end="url(#arrow)"/>
+<line x1="500" y1="205" x2="530" y2="205" stroke="#5F6368" stroke-width="2.2" marker-end="url(#arrow)"/>
+<line x1="730" y1="205" x2="760" y2="205" stroke="#5F6368" stroke-width="2.2" marker-end="url(#arrow)"/>
+<rect x="150" y="330" width="360" height="70" rx="12" fill="#E8F0FE" stroke="#1A73E8" stroke-width="2"/>
+<text x="330.0" y="369.9" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="14" fill="#202124" text-anchor="middle" style="opacity:1">结构验证器：schema/类型/属性</text>
+<rect x="590" y="330" width="360" height="70" rx="12" fill="#FEF7E0" stroke="#B06000" stroke-width="2"/>
+<text x="770.0" y="369.55" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="13" fill="#202124" text-anchor="middle" style="opacity:1">目标合法性验证器：dtype/layout/location/shape</text>
+<rect x="300" y="440" width="500" height="60" rx="12" fill="#F1F3F4" stroke="#5F6368" stroke-width="2"/>
+<text x="550.0" y="475.25" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="opacity:1">后端画像 / 能力门控 / 一致性等级</text>
+<text x="60" y="538.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="12" fill="#80868B" text-anchor="start" style="opacity:1">示意图，非规范；用于建立直觉，不替代文字说明。</text>
+</svg>

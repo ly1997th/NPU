@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="500" viewBox="0 0 960 500" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="2.5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,5 L8,2.5 z" fill="#78909c"/>
+    </marker>
+    <style>
+      .panel { fill:#f5f5f5; stroke:#90a4ae; stroke-width:1.5; }
+      .title { font-size:18px; font-weight:bold; fill:#263238; }
+      .code { font-family:'Cascadia Code','Consolas',monospace; font-size:14px; fill:#102027; }
+      .label { font-size:14px; font-weight:bold; fill:#263238; }
+      .small { font-size:12px; fill:#455a64; }
+      .box { fill:#ffffff; stroke:#78909c; stroke-width:1.5; }
+      .blue { fill:#e3f2fd; stroke:#1565c0; }
+      .orange { fill:#fff3e0; stroke:#ef6c00; }
+      .green { fill:#e8f5e9; stroke:#2e7d32; }
+      .red { fill:#ffebee; stroke:#c62828; }
+      .gray { fill:#eceff1; stroke:#546e7a; }
+      .line { stroke:#78909c; stroke-width:1.5; fill:none; marker-end:url(#arrow); }
+    </style>
+  </defs>
+  <text x="480" y="30" text-anchor="middle" class="title">C++ 类型 ↔ 约束字母 ↔ PTX 类型：三者必须对齐</text>
+
+  <text x="150" y="62" text-anchor="middle" class="label">C++ 类型</text>
+  <text x="480" y="62" text-anchor="middle" class="label">约束字母</text>
+  <text x="810" y="62" text-anchor="middle" class="label">PTX 类型后缀</text>
+
+  <rect x="40" y="76" width="220" height="38" rx="7" class="box blue"/>
+  <text x="150" y="95" text-anchor="middle" dominant-baseline="central" class="code">short</text>
+  <rect x="370" y="76" width="220" height="38" rx="7" class="box orange"/>
+  <text x="480" y="95" text-anchor="middle" dominant-baseline="central" class="code">"h"</text>
+  <rect x="700" y="76" width="220" height="38" rx="7" class="box green"/>
+  <text x="810" y="95" text-anchor="middle" dominant-baseline="central" class="code">.s16 .u16 .b16</text>
+  <line x1="260" y1="95" x2="370" y2="95" class="line"/>
+  <line x1="590" y1="95" x2="700" y2="95" class="line"/>
+
+  <rect x="40" y="128" width="220" height="38" rx="7" class="box blue"/>
+  <text x="150" y="147" text-anchor="middle" dominant-baseline="central" class="code">int / unsigned</text>
+  <rect x="370" y="128" width="220" height="38" rx="7" class="box orange"/>
+  <text x="480" y="147" text-anchor="middle" dominant-baseline="central" class="code">"r"</text>
+  <rect x="700" y="128" width="220" height="38" rx="7" class="box green"/>
+  <text x="810" y="147" text-anchor="middle" dominant-baseline="central" class="code">.s32 .u32 .b32</text>
+  <line x1="260" y1="147" x2="370" y2="147" class="line"/>
+  <line x1="590" y1="147" x2="700" y2="147" class="line"/>
+
+  <rect x="40" y="180" width="220" height="38" rx="7" class="box blue"/>
+  <text x="150" y="199" text-anchor="middle" dominant-baseline="central" class="code">long long / 指针</text>
+  <rect x="370" y="180" width="220" height="38" rx="7" class="box orange"/>
+  <text x="480" y="199" text-anchor="middle" dominant-baseline="central" class="code">"l"</text>
+  <rect x="700" y="180" width="220" height="38" rx="7" class="box green"/>
+  <text x="810" y="199" text-anchor="middle" dominant-baseline="central" class="code">.s64 .u64 .b64</text>
+  <line x1="260" y1="199" x2="370" y2="199" class="line"/>
+  <line x1="590" y1="199" x2="700" y2="199" class="line"/>
+
+  <rect x="40" y="232" width="220" height="38" rx="7" class="box blue"/>
+  <text x="150" y="251" text-anchor="middle" dominant-baseline="central" class="code">float</text>
+  <rect x="370" y="232" width="220" height="38" rx="7" class="box orange"/>
+  <text x="480" y="251" text-anchor="middle" dominant-baseline="central" class="code">"f"</text>
+  <rect x="700" y="232" width="220" height="38" rx="7" class="box green"/>
+  <text x="810" y="251" text-anchor="middle" dominant-baseline="central" class="code">.f32</text>
+  <line x1="260" y1="251" x2="370" y2="251" class="line"/>
+  <line x1="590" y1="251" x2="700" y2="251" class="line"/>
+
+  <rect x="40" y="284" width="220" height="38" rx="7" class="box blue"/>
+  <text x="150" y="303" text-anchor="middle" dominant-baseline="central" class="code">double</text>
+  <rect x="370" y="284" width="220" height="38" rx="7" class="box orange"/>
+  <text x="480" y="303" text-anchor="middle" dominant-baseline="central" class="code">"d"</text>
+  <rect x="700" y="284" width="220" height="38" rx="7" class="box green"/>
+  <text x="810" y="303" text-anchor="middle" dominant-baseline="central" class="code">.f64</text>
+  <line x1="260" y1="303" x2="370" y2="303" class="line"/>
+  <line x1="590" y1="303" x2="700" y2="303" class="line"/>
+
+  <rect x="40" y="336" width="220" height="38" rx="7" class="box blue"/>
+  <text x="150" y="355" text-anchor="middle" dominant-baseline="central" class="code">常量表达式</text>
+  <rect x="370" y="336" width="220" height="38" rx="7" class="box orange"/>
+  <text x="480" y="355" text-anchor="middle" dominant-baseline="central" class="code">"n"</text>
+  <rect x="700" y="336" width="220" height="38" rx="7" class="box gray"/>
+  <text x="810" y="355" text-anchor="middle" dominant-baseline="central" class="small">由指令决定（立即数）</text>
+  <line x1="260" y1="355" x2="370" y2="355" class="line"/>
+  <line x1="590" y1="355" x2="700" y2="355" class="line"/>
+
+  <rect x="30" y="392" width="900" height="46" rx="8" class="box red"/>
+  <text x="480" y="415" text-anchor="middle" class="label">对齐失败时编译器直接报错：asm operand type size(N) does not match type/size implied by constraint 'X'</text>
+
+  <text x="30" y="458" class="small">修饰符另算一层：= 只写（不保证保留旧值），+ 读写（原地更新必须用它）。它与约束字母正交，可以组合成 "=r"、'+r'、"=f" 等。</text>
+  <text x="30" y="482" class="small">官方约束列表没有 "m"；内存访问用 "l"(ptr) 加显式 ld/st。完整约束集合与精确语义以表 2 为准（本书绘制）。</text>
+</svg>

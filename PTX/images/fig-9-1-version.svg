@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="410" viewBox="0 0 960 410" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif">
+  <defs>
+    <style>
+      .box { fill:#ffffff; stroke:#37474f; stroke-width:2; }
+      .blue { fill:#e3f2fd; stroke:#1565c0; }
+      .orange { fill:#fff3e0; stroke:#ef6c00; }
+      .green { fill:#e8f5e9; stroke:#2e7d32; }
+      .gray { fill:#eceff1; stroke:#546e7a; }
+      .title { font-size:18px; font-weight:bold; fill:#263238; }
+      .label { font-size:14px; fill:#263238; }
+      .small { font-size:12px; fill:#455a64; }
+      .mono { font-family:'Cascadia Code','Consolas',monospace; font-size:13px; fill:#102027; }
+      .axis { stroke:#546e7a; stroke-width:2; }
+      .tick { stroke:#546e7a; stroke-width:2; }
+    </style>
+  </defs>
+  <text x="480" y="30" text-anchor="middle" class="title">三套版本号与两种链接：CUDA Toolkit / PTX ISA / 文档集</text>
+
+  <line x1="80" y1="120" x2="880" y2="120" class="axis"/>
+  <line x1="180" y1="112" x2="180" y2="128" class="tick"/>
+  <line x1="480" y1="112" x2="480" y2="128" class="tick"/>
+  <line x1="780" y1="112" x2="780" y2="128" class="tick"/>
+
+  <text x="180" y="80" text-anchor="middle" class="label">CUDA 12.8.0</text>
+  <text x="180" y="155" text-anchor="middle" class="label">PTX ISA 8.7</text>
+  <text x="480" y="80" text-anchor="middle" class="label">CUDA 13.2.0</text>
+  <text x="480" y="155" text-anchor="middle" class="label">PTX ISA 9.2</text>
+  <text x="780" y="80" text-anchor="middle" class="label">CUDA 13.5</text>
+  <text x="780" y="155" text-anchor="middle" class="label">PTX ISA 9.5</text>
+  <rect x="700" y="60" width="160" height="110" rx="8" fill="none" stroke="#2e7d32" stroke-width="2" stroke-dasharray="5 4"/>
+  <text x="780" y="185" text-anchor="middle" class="small">本书主线</text>
+
+  <rect x="70" y="220" width="390" height="95" rx="9" class="box blue"/>
+  <text x="90" y="245" class="label">HTML 当前版（浮动链接）</text>
+  <text x="90" y="268" class="small">会随新 CUDA 发布指向新版；引用前看页面 &lt;title&gt; 的版本号。</text>
+  <text x="90" y="290" class="small">例：PTX ISA 9.5 documentation。</text>
+
+  <rect x="500" y="220" width="390" height="95" rx="9" class="box orange"/>
+  <text x="520" y="245" class="label">PDF ptx_isa_9.5.pdf（固定版本）</text>
+  <text x="520" y="268" class="small">文件是固定快照；升级后要重新获取新 PDF。</text>
+  <text x="520" y="290" class="small">不要把旧 PDF 当成“永远最新”。</text>
+
+  <rect x="70" y="335" width="820" height="51" rx="8" class="box gray"/>
+  <text x="86" y="357" class="mono">归档 URL 模式：docs.nvidia.com/cuda/archive/&lt;版本&gt;/parallel-thread-execution/index.html</text>
+  <text x="86" y="376" class="small">示例：13.2.0 → PTX ISA 9.2；12.8.0 → PTX ISA 8.7。归档首页是动态列表。</text>
+
+  <text x="70" y="404" class="small">CUDA Toolkit 版本、PTX ISA 版本、文档集版本是三个相关但不同的编号；不要用“CUDA 13.5”直接代替“PTX ISA 9.5”。</text>
+</svg>

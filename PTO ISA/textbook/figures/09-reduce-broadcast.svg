@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="480" viewBox="0 0 1100 480">
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+    <path d="M0,0 L0,6 L9,3 z" fill="#5F6368"/>
+  </marker>
+</defs>
+<rect width="1100" height="480" fill="#FFFFFF"/>
+<text x="60" y="52.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="26" fill="#202124" text-anchor="start" style="font-weight:700;opacity:1">归约与广播：轴决定语义</text>
+<text x="60" y="92.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#5F6368" text-anchor="start" style="opacity:1">归约和广播都必须先问：沿哪个轴？有效区域是什么？</text>
+<text x="260" y="110.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="16" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">按行归约 TROWSUM</text>
+<rect x="120" y="140" width="46" height="46" fill="#E8F0FE" stroke="#1A73E8"/>
+<rect x="166" y="140" width="46" height="46" fill="#E8F0FE" stroke="#1A73E8"/>
+<rect x="212" y="140" width="46" height="46" fill="#E8F0FE" stroke="#1A73E8"/>
+<rect x="258" y="140" width="46" height="46" fill="#E8F0FE" stroke="#1A73E8"/>
+<rect x="304" y="140" width="46" height="46" fill="#E8F0FE" stroke="#1A73E8"/>
+<rect x="120" y="186" width="46" height="46" fill="#E8F0FE" stroke="#1A73E8"/>
+<rect x="166" y="186" width="46" height="46" fill="#E8F0FE" stroke="#1A73E8"/>
+<rect x="212" y="186" width="46" height="46" fill="#E8F0FE" stroke="#1A73E8"/>
+<rect x="258" y="186" width="46" height="46" fill="#E8F0FE" stroke="#1A73E8"/>
+<rect x="304" y="186" width="46" height="46" fill="#E8F0FE" stroke="#1A73E8"/>
+<rect x="120" y="232" width="46" height="46" fill="#E8F0FE" stroke="#1A73E8"/>
+<rect x="166" y="232" width="46" height="46" fill="#E8F0FE" stroke="#1A73E8"/>
+<rect x="212" y="232" width="46" height="46" fill="#E8F0FE" stroke="#1A73E8"/>
+<rect x="258" y="232" width="46" height="46" fill="#E8F0FE" stroke="#1A73E8"/>
+<rect x="304" y="232" width="46" height="46" fill="#E8F0FE" stroke="#1A73E8"/>
+<rect x="120" y="278" width="46" height="46" fill="#E8F0FE" stroke="#1A73E8"/>
+<rect x="166" y="278" width="46" height="46" fill="#E8F0FE" stroke="#1A73E8"/>
+<rect x="212" y="278" width="46" height="46" fill="#E8F0FE" stroke="#1A73E8"/>
+<rect x="258" y="278" width="46" height="46" fill="#E8F0FE" stroke="#1A73E8"/>
+<rect x="304" y="278" width="46" height="46" fill="#E8F0FE" stroke="#1A73E8"/>
+<text x="400" y="240.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#137333" text-anchor="middle" style="opacity:1">Σ 每行</text>
+<text x="400" y="260.25" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#137333" text-anchor="middle" style="opacity:1">→ 一列</text>
+<line x1="350" y1="230" x2="390" y2="230" stroke="#5F6368" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="760" y="110.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="16" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">按行广播 TROWEXPAND</text>
+<rect x="620" y="140" width="46" height="46" fill="#FEF7E0" stroke="#B06000"/>
+<rect x="666" y="140" width="46" height="46" fill="#E6F4EA" stroke="#B06000"/>
+<rect x="712" y="140" width="46" height="46" fill="#E6F4EA" stroke="#B06000"/>
+<rect x="758" y="140" width="46" height="46" fill="#E6F4EA" stroke="#B06000"/>
+<rect x="804" y="140" width="46" height="46" fill="#E6F4EA" stroke="#B06000"/>
+<rect x="620" y="186" width="46" height="46" fill="#FEF7E0" stroke="#B06000"/>
+<rect x="666" y="186" width="46" height="46" fill="#E6F4EA" stroke="#B06000"/>
+<rect x="712" y="186" width="46" height="46" fill="#E6F4EA" stroke="#B06000"/>
+<rect x="758" y="186" width="46" height="46" fill="#E6F4EA" stroke="#B06000"/>
+<rect x="804" y="186" width="46" height="46" fill="#E6F4EA" stroke="#B06000"/>
+<rect x="620" y="232" width="46" height="46" fill="#FEF7E0" stroke="#B06000"/>
+<rect x="666" y="232" width="46" height="46" fill="#E6F4EA" stroke="#B06000"/>
+<rect x="712" y="232" width="46" height="46" fill="#E6F4EA" stroke="#B06000"/>
+<rect x="758" y="232" width="46" height="46" fill="#E6F4EA" stroke="#B06000"/>
+<rect x="804" y="232" width="46" height="46" fill="#E6F4EA" stroke="#B06000"/>
+<rect x="620" y="278" width="46" height="46" fill="#FEF7E0" stroke="#B06000"/>
+<rect x="666" y="278" width="46" height="46" fill="#E6F4EA" stroke="#B06000"/>
+<rect x="712" y="278" width="46" height="46" fill="#E6F4EA" stroke="#B06000"/>
+<rect x="758" y="278" width="46" height="46" fill="#E6F4EA" stroke="#B06000"/>
+<rect x="804" y="278" width="46" height="46" fill="#E6F4EA" stroke="#B06000"/>
+<line x1="666" y1="230" x2="712" y2="230" stroke="#5F6368" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="760" y="380.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="14" fill="#202124" text-anchor="middle" style="opacity:1">src[i,0] 广播到整行</text>
+<text x="60" y="458.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="12" fill="#80868B" text-anchor="start" style="opacity:1">示意图，非规范；用于建立直觉，不替代文字说明。</text>
+</svg>

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#37474f"/>
+    </marker>
+    <style>
+      .box { fill:#ffffff; stroke:#37474f; stroke-width:2; }
+      .blue { fill:#e3f2fd; stroke:#1565c0; }
+      .orange { fill:#fff3e0; stroke:#ef6c00; }
+      .green { fill:#e8f5e9; stroke:#2e7d32; }
+      .gray { fill:#eceff1; stroke:#546e7a; }
+      .title { font-size:18px; font-weight:bold; fill:#263238; }
+      .label { font-size:15px; fill:#263238; }
+      .small { font-size:12px; fill:#455a64; }
+      .arrow { stroke:#37474f; stroke-width:2; fill:none; marker-end:url(#arrow); }
+    </style>
+  </defs>
+  <text x="480" y="30" text-anchor="middle" class="title">CUDA 执行模型：Grid → Block（CTA）→ Warp → Thread</text>
+
+  <rect x="30" y="60" width="280" height="330" rx="10" class="box blue"/>
+  <text x="170" y="90" text-anchor="middle" class="label">Grid（网格）</text>
+  <rect x="50" y="115" width="100" height="55" rx="6" class="box"/>
+  <text x="100" y="147" text-anchor="middle" class="small">Block 0</text>
+  <rect x="190" y="115" width="100" height="55" rx="6" class="box"/>
+  <text x="240" y="147" text-anchor="middle" class="small">Block 1</text>
+  <rect x="50" y="190" width="100" height="55" rx="6" class="box"/>
+  <text x="100" y="222" text-anchor="middle" class="small">Block 2</text>
+  <rect x="190" y="190" width="100" height="55" rx="6" class="box"/>
+  <text x="240" y="222" text-anchor="middle" class="small">Block 3</text>
+  <rect x="50" y="265" width="100" height="55" rx="6" class="box"/>
+  <text x="100" y="297" text-anchor="middle" class="small">…</text>
+  <rect x="190" y="265" width="100" height="55" rx="6" class="box"/>
+  <text x="240" y="297" text-anchor="middle" class="small">Block N</text>
+  <text x="170" y="360" text-anchor="middle" class="small">一个 kernel 启动对应一个 grid</text>
+
+  <rect x="340" y="60" width="280" height="330" rx="10" class="box orange"/>
+  <text x="480" y="90" text-anchor="middle" class="label">Block（线程块 / CTA）</text>
+  <rect x="360" y="115" width="240" height="48" rx="6" class="box"/>
+  <text x="480" y="145" text-anchor="middle" class="small">Warp 0（32 线程）</text>
+  <rect x="360" y="177" width="240" height="48" rx="6" class="box"/>
+  <text x="480" y="207" text-anchor="middle" class="small">Warp 1（32 线程）</text>
+  <rect x="360" y="239" width="240" height="48" rx="6" class="box"/>
+  <text x="480" y="269" text-anchor="middle" class="small">Warp 2（32 线程）</text>
+  <rect x="360" y="301" width="240" height="48" rx="6" class="box"/>
+  <text x="480" y="331" text-anchor="middle" class="small">Warp 3（32 线程）</text>
+  <text x="480" y="375" text-anchor="middle" class="small">一个 block 由一个或多个 warp 组成</text>
+
+  <rect x="650" y="60" width="280" height="330" rx="10" class="box green"/>
+  <text x="790" y="90" text-anchor="middle" class="label">Warp（线程束）</text>
+  <rect x="670" y="115" width="50" height="40" rx="5" class="box"/>
+  <text x="695" y="140" text-anchor="middle" class="small">T0</text>
+  <rect x="730" y="115" width="50" height="40" rx="5" class="box"/>
+  <text x="755" y="140" text-anchor="middle" class="small">T1</text>
+  <rect x="790" y="115" width="50" height="40" rx="5" class="box"/>
+  <text x="815" y="140" text-anchor="middle" class="small">T2</text>
+  <rect x="850" y="115" width="50" height="40" rx="5" class="box"/>
+  <text x="875" y="140" text-anchor="middle" class="small">T3</text>
+  <rect x="670" y="170" width="50" height="40" rx="5" class="box"/>
+  <text x="695" y="195" text-anchor="middle" class="small">T4</text>
+  <rect x="730" y="170" width="50" height="40" rx="5" class="box"/>
+  <text x="755" y="195" text-anchor="middle" class="small">T5</text>
+  <rect x="790" y="170" width="50" height="40" rx="5" class="box"/>
+  <text x="815" y="195" text-anchor="middle" class="small">T6</text>
+  <rect x="850" y="170" width="50" height="40" rx="5" class="box"/>
+  <text x="875" y="195" text-anchor="middle" class="small">T7</text>
+  <text x="790" y="245" text-anchor="middle" class="small">… 通常共 32 个线程（lane）</text>
+  <text x="790" y="275" text-anchor="middle" class="small">同一 warp 执行同一条指令</text>
+  <text x="790" y="300" text-anchor="middle" class="small">活跃掩码决定哪些 lane 生效</text>
+  <text x="790" y="325" text-anchor="middle" class="small">这就是 SIMT 的基本单位</text>
+
+  <line x1="310" y1="225" x2="336" y2="225" class="arrow"/>
+  <line x1="620" y1="225" x2="646" y2="225" class="arrow"/>
+  <text x="323" y="215" text-anchor="middle" class="small">包含</text>
+  <text x="633" y="215" text-anchor="middle" class="small">包含</text>
+
+  <text x="30" y="425" class="small">“通常 32 个线程”指当前 NVIDIA GPU 的常见情况；具体 machine model 与 warp 行为以表1第3章为准。</text>
+</svg>

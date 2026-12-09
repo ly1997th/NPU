@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif">
+  <defs>
+    <style>
+      .panel { fill:#f5f5f5; stroke:#90a4ae; stroke-width:1.5; }
+      .title { font-size:18px; font-weight:bold; fill:#263238; }
+      .code { font-family:'Cascadia Code','Consolas',monospace; font-size:15px; fill:#102027; }
+      .label { font-size:14px; font-weight:bold; fill:#263238; }
+      .small { font-size:12px; fill:#455a64; }
+      .box { fill:#ffffff; stroke:#78909c; stroke-width:1.5; }
+      .blue { fill:#e3f2fd; stroke:#1565c0; }
+      .orange { fill:#fff3e0; stroke:#ef6c00; }
+      .green { fill:#e8f5e9; stroke:#2e7d32; }
+      .red { fill:#ffebee; stroke:#c62828; }
+      .gray { fill:#eceff1; stroke:#546e7a; }
+      .outer { fill:none; stroke:#546e7a; stroke-width:2; stroke-dasharray:6 4; }
+    </style>
+  </defs>
+  <text x="480" y="30" text-anchor="middle" class="title">五个核心状态空间：谁能看到</text>
+
+  <rect x="30" y="52" width="900" height="330" rx="12" class="outer"/>
+  <text x="48" y="76" class="small">一次 kernel 启动 = 一个 Grid</text>
+
+  <rect x="60" y="92" width="400" height="270" rx="10" class="box gray"/>
+  <text x="260" y="116" text-anchor="middle" class="label">一个 CTA（线程块 / block）</text>
+
+  <rect x="84" y="132" width="170" height="96" rx="8" class="box blue"/>
+  <text x="169" y="156" text-anchor="middle" class="label">.shared</text>
+  <text x="169" y="178" text-anchor="middle" class="small">CTA 内所有线程可见</text>
+  <text x="169" y="198" text-anchor="middle" class="small">需 bar.sync 同步</text>
+  <text x="169" y="218" text-anchor="middle" class="small">默认跨 block 不共享</text>
+
+  <rect x="274" y="132" width="162" height="96" rx="8" class="box green"/>
+  <text x="355" y="156" text-anchor="middle" class="label">.param</text>
+  <text x="355" y="178" text-anchor="middle" class="small">kernel 入口参数区</text>
+  <text x="355" y="198" text-anchor="middle" class="small">用 ld.param 读取</text>
+  <text x="355" y="218" text-anchor="middle" class="small">不是普通全局变量</text>
+
+  <rect x="84" y="244" width="170" height="100" rx="8" class="box orange"/>
+  <text x="169" y="268" text-anchor="middle" class="label">.reg</text>
+  <text x="169" y="290" text-anchor="middle" class="small">每线程私有</text>
+  <text x="169" y="310" text-anchor="middle" class="small">虚拟寄存器，最快</text>
+  <text x="169" y="330" text-anchor="middle" class="small">由 ptxas 分配</text>
+
+  <rect x="274" y="244" width="162" height="100" rx="8" class="box orange"/>
+  <text x="355" y="268" text-anchor="middle" class="label">.local</text>
+  <text x="355" y="290" text-anchor="middle" class="small">每线程私有</text>
+  <text x="355" y="310" text-anchor="middle" class="small">栈帧 / 寄存器溢出</text>
+  <text x="355" y="330" text-anchor="middle" class="small">不是"本地缓存"</text>
+
+  <rect x="490" y="92" width="416" height="270" rx="10" class="box blue"/>
+  <text x="698" y="116" text-anchor="middle" class="label">.global　全局内存</text>
+  <text x="698" y="148" text-anchor="middle" class="small">Grid 内所有线程可见</text>
+  <text x="698" y="176" text-anchor="middle" class="small">kernel 的输入输出通常在这里</text>
+  <text x="698" y="204" text-anchor="middle" class="small">生命周期通常跨 kernel</text>
+  <text x="698" y="232" text-anchor="middle" class="small">用 ld.global / st.global 访问</text>
+  <text x="698" y="272" text-anchor="middle" class="small">C++ 指针是泛型地址，</text>
+  <text x="698" y="292" text-anchor="middle" class="small">可能需要先 cvta 转换</text>
+  <text x="698" y="322" text-anchor="middle" class="small">（详见第 5 章）</text>
+
+  <rect x="30" y="398" width="900" height="44" rx="8" class="box red"/>
+  <text x="480" y="425" text-anchor="middle" class="label">状态空间 ≠ C++ 作用域：它是 PTX 对"存储在哪里、谁能看到"的分类</text>
+
+  <text x="30" y="466" class="small">.reg 与 .local 都是每线程私有，区别在于：.reg 是虚拟寄存器（最快），.local 是设备内存里的每线程空间（常与栈和溢出相关）。</text>
+  <text x="30" y="490" class="small">完整状态空间（含 .sreg / .const / .tex）与 cluster 相关的 .shared 可见范围，见第 4 章 3.4；权威依据是表 1 第 4 章（本书绘制）。</text>
+</svg>

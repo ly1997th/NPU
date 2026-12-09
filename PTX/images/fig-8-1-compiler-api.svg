@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="390" viewBox="0 0 960 390" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="2.5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,5 L8,2.5 z" fill="#78909c"/>
+    </marker>
+    <style>
+      .box { fill:#ffffff; stroke:#37474f; stroke-width:2; }
+      .blue { fill:#e3f2fd; stroke:#1565c0; }
+      .orange { fill:#fff3e0; stroke:#ef6c00; }
+      .green { fill:#e8f5e9; stroke:#2e7d32; }
+      .gray { fill:#eceff1; stroke:#546e7a; }
+      .red { fill:#ffebee; stroke:#c62828; }
+      .title { font-size:18px; font-weight:bold; fill:#263238; }
+      .mono { font-family:'Cascadia Code','Consolas',monospace; font-size:14px; font-weight:bold; fill:#263238; }
+      .label { font-size:13px; fill:#263238; }
+      .small { font-size:12px; fill:#455a64; }
+      .arrow { stroke:#78909c; stroke-width:1.6; fill:none; marker-end:url(#arrow); }
+      .dash { stroke:#c62828; stroke-width:1.6; stroke-dasharray:5 4; fill:none; marker-end:url(#arrow); }
+    </style>
+  </defs>
+  <text x="480" y="30" text-anchor="middle" class="title">PTX Compiler API 的典型流程：PTX 字符串 → cubin → 模块加载</text>
+
+  <rect x="30" y="80" width="150" height="72" rx="9" class="box orange"/>
+  <text x="105" y="110" text-anchor="middle" class="label">PTX 字符串</text>
+  <text x="105" y="132" text-anchor="middle" class="small">运行期生成或读取</text>
+
+  <rect x="215" y="80" width="200" height="72" rx="9" class="box gray"/>
+  <text x="315" y="108" text-anchor="middle" class="mono">nvPTXCompilerCreate</text>
+  <text x="315" y="132" text-anchor="middle" class="small">创建编译器句柄</text>
+
+  <rect x="450" y="80" width="210" height="72" rx="9" class="box gray"/>
+  <text x="555" y="108" text-anchor="middle" class="mono">nvPTXCompilerCompile</text>
+  <text x="555" y="132" text-anchor="middle" class="small">编译，可传选项</text>
+
+  <rect x="695" y="80" width="120" height="72" rx="9" class="box green"/>
+  <text x="755" y="110" text-anchor="middle" class="label">cubin</text>
+  <text x="755" y="132" text-anchor="middle" class="small">编译产物</text>
+
+  <line x1="180" y1="116" x2="211" y2="116" class="arrow"/>
+  <line x1="415" y1="116" x2="446" y2="116" class="arrow"/>
+  <line x1="660" y1="116" x2="691" y2="116" class="arrow"/>
+
+  <rect x="450" y="205" width="210" height="62" rx="9" class="box red"/>
+  <text x="555" y="230" text-anchor="middle" class="label">错误日志 / 信息日志</text>
+  <text x="555" y="252" text-anchor="middle" class="small">编译失败时先读日志</text>
+  <line x1="555" y1="152" x2="555" y2="201" class="dash"/>
+
+  <rect x="695" y="205" width="210" height="62" rx="9" class="box gray"/>
+  <text x="800" y="230" text-anchor="middle" class="mono">cuModuleLoadData</text>
+  <text x="800" y="252" text-anchor="middle" class="small">把模块映像加载到上下文</text>
+  <line x1="755" y1="152" x2="780" y2="201" class="arrow"/>
+
+  <rect x="695" y="305" width="210" height="52" rx="9" class="box blue"/>
+  <text x="800" y="337" text-anchor="middle" class="label">GPU 模块可被启动</text>
+  <line x1="800" y1="267" x2="800" y2="301" class="arrow"/>
+
+  <rect x="215" y="305" width="445" height="52" rx="9" class="box gray" stroke-dasharray="6 4"/>
+  <text x="437" y="327" text-anchor="middle" class="label">可选路径：nvJitLink 用于链接多个 PTX/模块</text>
+  <text x="437" y="347" text-anchor="middle" class="small">具体能力、输入输出与版本要求以表4/官方文档为准</text>
+
+  <text x="30" y="382" class="small">图中函数名来自表4；签名、参数顺序、返回码与选项字符串必须以表4为准。此图是典型流程，不是唯一流程。</text>
+</svg>

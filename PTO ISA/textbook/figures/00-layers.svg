@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="620" viewBox="0 0 1100 620">
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+    <path d="M0,0 L0,6 L9,3 z" fill="#5F6368"/>
+  </marker>
+</defs>
+<rect width="1100" height="620" fill="#FFFFFF"/>
+<text x="60" y="52.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="26" fill="#202124" text-anchor="start" style="font-weight:700;opacity:1">PTO ISA 材料层级与学习顺序</text>
+<text x="60" y="92.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#5F6368" text-anchor="start" style="opacity:1">五个层级不是五种说法，而是五种性质的依据。</text>
+<rect x="90" y="130" width="520" height="68" rx="12" fill="#F3E8FD" stroke="#7627BB" stroke-width="2"/>
+<text x="350.0" y="159.52" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="14" fill="#202124" text-anchor="middle" style="opacity:1">[SPEC]  asl/</text>
+<text x="350.0" y="178.42000000000002" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="14" fill="#202124" text-anchor="middle" style="opacity:1">规范性 ASL/NDF · 最高语义权威</text>
+<text x="650" y="168.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="20" fill="#9AA0A6" text-anchor="middle" style="font-weight:700;opacity:1">1</text>
+<rect x="90" y="218" width="520" height="68" rx="12" fill="#E8F0FE" stroke="#1A73E8" stroke-width="2"/>
+<text x="350.0" y="247.52" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="14" fill="#202124" text-anchor="middle" style="opacity:1">[MIRROR]  docs/{arch,block,scalar,tile}/</text>
+<text x="350.0" y="266.42" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="14" fill="#202124" text-anchor="middle" style="opacity:1">ASL 的生成镜像 · 可读派生</text>
+<text x="650" y="256.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="20" fill="#9AA0A6" text-anchor="middle" style="font-weight:700;opacity:1">2</text>
+<rect x="90" y="306" width="520" height="68" rx="12" fill="#E6F4EA" stroke="#137333" stroke-width="2"/>
+<text x="350.0" y="335.52" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="14" fill="#202124" text-anchor="middle" style="opacity:1">[LIB]  docs/isa/ + include/</text>
+<text x="350.0" y="354.41999999999996" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="14" fill="#202124" text-anchor="middle" style="opacity:1">实现库的使用接口与示例</text>
+<text x="650" y="344.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="20" fill="#9AA0A6" text-anchor="middle" style="font-weight:700;opacity:1">3</text>
+<rect x="90" y="394" width="520" height="68" rx="12" fill="#FEF7E0" stroke="#B06000" stroke-width="2"/>
+<text x="350.0" y="423.52" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="14" fill="#202124" text-anchor="middle" style="opacity:1">[MANUAL]  docs/mkdocs/</text>
+<text x="350.0" y="442.41999999999996" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="14" fill="#202124" text-anchor="middle" style="opacity:1">叙事性手册 · 建立心智模型</text>
+<text x="650" y="432.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="20" fill="#9AA0A6" text-anchor="middle" style="font-weight:700;opacity:1">4</text>
+<rect x="90" y="482" width="520" height="68" rx="12" fill="#E4F7FB" stroke="#007B83" stroke-width="2"/>
+<text x="350.0" y="511.52" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="14" fill="#202124" text-anchor="middle" style="opacity:1">[COMMUNITY]  cann-920-pto-isa/</text>
+<text x="350.0" y="530.42" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="14" fill="#202124" text-anchor="middle" style="opacity:1">IR 接口、C++/IR 对照、硬件代际</text>
+<text x="650" y="520.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="20" fill="#9AA0A6" text-anchor="middle" style="font-weight:700;opacity:1">5</text>
+<text x="780" y="200.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="18" fill="#5F6368" text-anchor="middle" style="font-weight:700;opacity:1">权威层级</text>
+<text x="780" y="230.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="14" fill="#5F6368" text-anchor="middle" style="opacity:1">越往上越接近规范</text>
+<text x="780" y="300.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="18" fill="#5F6368" text-anchor="middle" style="font-weight:700;opacity:1">学习顺序</text>
+<text x="780" y="330.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="14" fill="#5F6368" text-anchor="middle" style="opacity:1">MANUAL → LIB/COMMUNITY</text>
+<text x="780" y="348.9" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="14" fill="#5F6368" text-anchor="middle" style="opacity:1">→ SPEC/MIRROR</text>
+<text x="60" y="598.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="12" fill="#80868B" text-anchor="start" style="opacity:1">示意图，非规范；用于建立直觉，不替代文字说明。</text>
+</svg>

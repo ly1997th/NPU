@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="460" viewBox="0 0 960 460" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#37474f"/>
+    </marker>
+    <style>
+      .box { fill:#ffffff; stroke:#37474f; stroke-width:2; }
+      .blue { fill:#e3f2fd; stroke:#1565c0; }
+      .orange { fill:#fff3e0; stroke:#ef6c00; }
+      .green { fill:#e8f5e9; stroke:#2e7d32; }
+      .gray { fill:#eceff1; stroke:#546e7a; }
+      .title { font-size:18px; font-weight:bold; fill:#263238; }
+      .label { font-size:16px; fill:#263238; }
+      .small { font-size:13px; fill:#455a64; }
+      .arrow { stroke:#37474f; stroke-width:2; fill:none; marker-end:url(#arrow); }
+    </style>
+  </defs>
+  <text x="480" y="30" text-anchor="middle" class="title">PTX 在软件栈中的位置：越往上越接近源程序，越往下越接近硬件</text>
+
+  <text x="24" y="85" class="small">更接近源程序</text>
+  <text x="24" y="390" class="small">更接近硬件</text>
+
+  <rect x="80" y="50" width="800" height="70" rx="10" class="box blue"/>
+  <text x="480" y="80" text-anchor="middle" class="label">CUDA C++ / 库 / intrinsics</text>
+  <text x="480" y="103" text-anchor="middle" class="small">程序员主要工作层</text>
+
+  <rect x="80" y="150" width="800" height="70" rx="10" class="box orange"/>
+  <text x="480" y="180" text-anchor="middle" class="label">PTX 虚拟 ISA（版本化、可读、可写）</text>
+  <text x="480" y="203" text-anchor="middle" class="small">编译器生成；跨 NVIDIA GPU 的虚拟指令集</text>
+
+  <rect x="80" y="250" width="800" height="70" rx="10" class="box green"/>
+  <text x="480" y="280" text-anchor="middle" class="label">cubin / SASS（架构相关）</text>
+  <text x="480" y="303" text-anchor="middle" class="small">ptxas 汇编产物；具体 GPU 架构的机器指令</text>
+
+  <rect x="80" y="350" width="800" height="70" rx="10" class="box gray"/>
+  <text x="480" y="380" text-anchor="middle" class="label">NVIDIA GPU 硬件</text>
+  <text x="480" y="403" text-anchor="middle" class="small">执行 SASS，不直接执行 PTX</text>
+
+  <line x1="480" y1="120" x2="480" y2="146" class="arrow"/>
+  <line x1="480" y1="220" x2="480" y2="246" class="arrow"/>
+  <line x1="480" y1="320" x2="480" y2="346" class="arrow"/>
+
+  <text x="494" y="138" class="small">nvcc 生成 PTX</text>
+  <text x="494" y="238" class="small">ptxas 汇编为 cubin</text>
+  <text x="494" y="338" class="small">驱动加载并执行</text>
+
+  <text x="80" y="448" class="small">记住：PTX 不是 SASS，也不是硬件指令集；它是编译器与工具链之间的版本化虚拟 ISA。</text>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="450" viewBox="0 0 960 450" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif">
+  <defs>
+    <style>
+      .panel { fill:#f5f5f5; stroke:#90a4ae; stroke-width:1.5; }
+      .title { font-size:18px; font-weight:bold; fill:#263238; }
+      .code { font-family:'Cascadia Code','Consolas',monospace; font-size:15px; fill:#102027; }
+      .comment { font-family:'Cascadia Code','Consolas',monospace; font-size:14px; fill:#607d8b; }
+      .label { font-size:13px; fill:#263238; }
+      .small { font-size:12px; fill:#455a64; }
+      .line { stroke:#b0bec5; stroke-width:1.3; fill:none; }
+      .dot { fill:#ef6c00; }
+    </style>
+  </defs>
+  <text x="480" y="30" text-anchor="middle" class="title">一个最小 PTX 模块的骨架：头部 + 入口 + 指令</text>
+
+  <rect x="30" y="55" width="550" height="365" rx="8" class="panel"/>
+
+  <text x="45" y="92" class="code">.version 9.5</text>
+  <text x="45" y="122" class="code">.target sm_&lt;NN&gt;</text>
+  <text x="45" y="152" class="code">.address_size 64</text>
+  <text x="45" y="182" class="code"> </text>
+  <text x="45" y="212" class="code">.visible .entry my_kernel(.param .u64 p) {</text>
+  <text x="65" y="242" class="code">.reg .b32 %r&lt;2&gt;;</text>
+  <text x="65" y="272" class="code">.reg .b64 %rd&lt;2&gt;;</text>
+  <text x="65" y="302" class="code">ld.param.u64 %rd1, [p];</text>
+  <text x="65" y="332" class="code">ret;</text>
+  <text x="45" y="362" class="code">}</text>
+
+  <text x="420" y="122" class="comment">// 目标架构占位</text>
+
+  <line x1="580" y1="87" x2="600" y2="87" class="line"/>
+  <line x1="580" y1="117" x2="600" y2="117" class="line"/>
+  <line x1="580" y1="147" x2="600" y2="147" class="line"/>
+  <line x1="580" y1="207" x2="600" y2="207" class="line"/>
+  <line x1="580" y1="237" x2="600" y2="237" class="line"/>
+  <line x1="580" y1="297" x2="600" y2="297" class="line"/>
+  <line x1="580" y1="327" x2="600" y2="327" class="line"/>
+
+  <circle cx="588" cy="87" r="3" class="dot"/>
+  <circle cx="588" cy="117" r="3" class="dot"/>
+  <circle cx="588" cy="147" r="3" class="dot"/>
+  <circle cx="588" cy="207" r="3" class="dot"/>
+  <circle cx="588" cy="237" r="3" class="dot"/>
+  <circle cx="588" cy="297" r="3" class="dot"/>
+  <circle cx="588" cy="327" r="3" class="dot"/>
+
+  <text x="610" y="92" class="label">.version：PTX ISA 版本</text>
+  <text x="610" y="122" class="label">.target：目标架构（替换 sm_&lt;NN&gt;）</text>
+  <text x="610" y="152" class="label">.address_size：地址位宽</text>
+  <text x="610" y="212" class="label">.visible .entry：导出入口</text>
+  <text x="610" y="242" class="label">.reg：虚拟寄存器声明</text>
+  <text x="610" y="302" class="label">ld.param：读取 kernel 参数</text>
+  <text x="610" y="332" class="label">ret：返回</text>
+
+  <text x="30" y="440" class="small">这是最小骨架，不是编译器逐字输出；真实模块通常还有更多寄存器、标签、调试/链接指示符。入口返回值与参数写法以表1语法章节为准。</text>
+</svg>

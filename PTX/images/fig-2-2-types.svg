@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="2.5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,5 L8,2.5 z" fill="#78909c"/>
+    </marker>
+    <style>
+      .panel { fill:#f5f5f5; stroke:#90a4ae; stroke-width:1.5; }
+      .title { font-size:18px; font-weight:bold; fill:#263238; }
+      .code { font-family:'Cascadia Code','Consolas',monospace; font-size:15px; fill:#102027; }
+      .label { font-size:14px; font-weight:bold; fill:#263238; }
+      .small { font-size:12px; fill:#455a64; }
+      .box { fill:#ffffff; stroke:#78909c; stroke-width:1.5; }
+      .blue { fill:#e3f2fd; stroke:#1565c0; }
+      .orange { fill:#fff3e0; stroke:#ef6c00; }
+      .green { fill:#e8f5e9; stroke:#2e7d32; }
+      .red { fill:#ffebee; stroke:#c62828; }
+      .gray { fill:#eceff1; stroke:#546e7a; }
+    </style>
+  </defs>
+  <text x="480" y="30" text-anchor="middle" class="title">同样是 32 位：.b32 / .u32 / .s32 的区别</text>
+
+  <rect x="30" y="52" width="900" height="54" rx="8" class="panel"/>
+  <text x="480" y="85" text-anchor="middle" class="code">同一个位模式 1111...1111（32 个 1）</text>
+
+  <rect x="40" y="130" width="270" height="150" rx="9" class="box gray"/>
+  <text x="175" y="156" text-anchor="middle" class="label">.b32　只看位宽</text>
+  <text x="175" y="182" text-anchor="middle" class="code">0xFFFFFFFF</text>
+  <text x="175" y="208" text-anchor="middle" class="small">不解释符号，不做算术语义假设</text>
+  <text x="175" y="232" text-anchor="middle" class="small">适合：位掩码、标志位、位运算</text>
+  <text x="175" y="256" text-anchor="middle" class="small">例：and.b32 / or.b32 / xor.b32</text>
+
+  <rect x="345" y="130" width="270" height="150" rx="9" class="box blue"/>
+  <text x="480" y="156" text-anchor="middle" class="label">.u32　无符号整数</text>
+  <text x="480" y="182" text-anchor="middle" class="code">4294967295</text>
+  <text x="480" y="208" text-anchor="middle" class="small">比较 / 移位 / 除法按无符号解释</text>
+  <text x="480" y="232" text-anchor="middle" class="small">适合：地址、计数、掩码</text>
+  <text x="480" y="256" text-anchor="middle" class="small">例：shr.u32 补 0；setp.lt.u32</text>
+
+  <rect x="650" y="130" width="270" height="150" rx="9" class="box orange"/>
+  <text x="785" y="156" text-anchor="middle" class="label">.s32　有符号整数</text>
+  <text x="785" y="182" text-anchor="middle" class="code">-1</text>
+  <text x="785" y="208" text-anchor="middle" class="small">比较 / 移位 / 除法按有符号解释</text>
+  <text x="785" y="232" text-anchor="middle" class="small">适合：可能为负的数值</text>
+  <text x="785" y="256" text-anchor="middle" class="small">例：shr.s32 按符号位填充</text>
+
+  <rect x="30" y="302" width="900" height="46" rx="8" class="box red"/>
+  <text x="480" y="330" text-anchor="middle" class="label">关键差异：add.s32 与 add.u32 结果相同，但 shr / setp / div 的语义不同</text>
+
+  <text x="30" y="378" class="small">常见错误：把 .b32 当成"有符号 32 位"。.b32 只表示位宽，符号语义由指令上的类型后缀决定。</text>
+  <text x="30" y="402" class="small">写 PTX 时让类型和意图一致：位运算用 .b32，地址与计数用 .u32，可能为负的数值用 .s32。</text>
+  <text x="30" y="426" class="small">类型的完整列表与每个指令允许的类型组合，以表 1 第 4 章和对应指令页为准（本书绘制）。</text>
+</svg>

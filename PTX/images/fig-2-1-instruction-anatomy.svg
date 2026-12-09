@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="330" viewBox="0 0 960 330" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="2.5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,5 L8,2.5 z" fill="#78909c"/>
+    </marker>
+    <style>
+      .panel { fill:#f5f5f5; stroke:#90a4ae; stroke-width:1.5; }
+      .title { font-size:18px; font-weight:bold; fill:#263238; }
+      .code { font-family:'Cascadia Code','Consolas',monospace; font-size:28px; fill:#102027; }
+      .label { font-size:14px; font-weight:bold; fill:#263238; }
+      .small { font-size:12px; fill:#455a64; }
+      .box { fill:#ffffff; stroke:#78909c; stroke-width:1.5; }
+      .line { stroke:#78909c; stroke-width:1.3; stroke-dasharray:4 4; fill:none; marker-end:url(#arrow); }
+    </style>
+  </defs>
+  <text x="480" y="30" text-anchor="middle" class="title">读一条 PTX 指令：先拆成“做什么 / 哪里 / 什么类型 / 哪个操作数”</text>
+
+  <rect x="230" y="78" width="500" height="66" rx="8" class="panel"/>
+  <text x="480" y="122" text-anchor="middle" class="code">ld.global.u32 %r1, [%rd1];</text>
+
+  <rect x="35" y="205" width="160" height="78" rx="8" class="box"/>
+  <text x="115" y="232" text-anchor="middle" class="label">ld</text>
+  <text x="115" y="254" text-anchor="middle" class="small">opcode：做什么</text>
+  <text x="115" y="272" text-anchor="middle" class="small">这里是“加载”</text>
+
+  <rect x="215" y="205" width="160" height="78" rx="8" class="box"/>
+  <text x="295" y="232" text-anchor="middle" class="label">.global</text>
+  <text x="295" y="254" text-anchor="middle" class="small">状态空间：访问哪里</text>
+  <text x="295" y="272" text-anchor="middle" class="small">全局内存</text>
+
+  <rect x="395" y="205" width="160" height="78" rx="8" class="box"/>
+  <text x="475" y="232" text-anchor="middle" class="label">.u32</text>
+  <text x="475" y="254" text-anchor="middle" class="small">类型：宽度/解释</text>
+  <text x="475" y="272" text-anchor="middle" class="small">32 位无符号</text>
+
+  <rect x="575" y="205" width="160" height="78" rx="8" class="box"/>
+  <text x="655" y="232" text-anchor="middle" class="label">%r1</text>
+  <text x="655" y="254" text-anchor="middle" class="small">目的操作数</text>
+  <text x="655" y="272" text-anchor="middle" class="small">写到哪里</text>
+
+  <rect x="755" y="205" width="170" height="78" rx="8" class="box"/>
+  <text x="840" y="232" text-anchor="middle" class="label">[%rd1]</text>
+  <text x="840" y="254" text-anchor="middle" class="small">地址操作数</text>
+  <text x="840" y="272" text-anchor="middle" class="small">从哪里读</text>
+
+  <line x1="330" y1="150" x2="115" y2="201" class="line"/>
+  <line x1="390" y1="150" x2="295" y2="201" class="line"/>
+  <line x1="470" y1="150" x2="475" y2="201" class="line"/>
+  <line x1="590" y1="150" x2="655" y2="201" class="line"/>
+  <line x1="660" y1="150" x2="840" y2="201" class="line"/>
+
+  <text x="35" y="315" class="small">不是所有指令都有这些部件；修饰符、类型与状态空间的可用组合随指令而异，必须以表1对应指令页为准。</text>
+</svg>

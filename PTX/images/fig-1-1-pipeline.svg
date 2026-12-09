@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="330" viewBox="0 0 960 330" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#37474f"/>
+    </marker>
+    <style>
+      .box { fill:#ffffff; stroke:#37474f; stroke-width:2; }
+      .blue { fill:#e3f2fd; stroke:#1565c0; }
+      .orange { fill:#fff3e0; stroke:#ef6c00; }
+      .green { fill:#e8f5e9; stroke:#2e7d32; }
+      .gray { fill:#eceff1; stroke:#546e7a; }
+      .title { font-size:18px; font-weight:bold; fill:#263238; }
+      .label { font-size:15px; fill:#263238; }
+      .small { font-size:13px; fill:#455a64; }
+      .arrow { stroke:#37474f; stroke-width:2; fill:none; marker-end:url(#arrow); }
+      .dash { stroke:#ef6c00; stroke-width:2; stroke-dasharray:6 5; fill:none; marker-end:url(#arrow); }
+    </style>
+  </defs>
+  <text x="480" y="30" text-anchor="middle" class="title">CUDA C++ → PTX → ptxas → cubin（离线编译主线）</text>
+
+  <rect x="40" y="80" width="150" height="80" rx="10" class="box blue"/>
+  <text x="115" y="110" text-anchor="middle" class="label">CUDA C++</text>
+  <text x="115" y="134" text-anchor="middle" class="small">源码 .cu</text>
+
+  <rect x="222" y="80" width="150" height="80" rx="10" class="box gray"/>
+  <text x="297" y="110" text-anchor="middle" class="label">nvcc</text>
+  <text x="297" y="134" text-anchor="middle" class="small">编译器驱动</text>
+
+  <rect x="404" y="80" width="150" height="80" rx="10" class="box orange"/>
+  <text x="479" y="110" text-anchor="middle" class="label">PTX</text>
+  <text x="479" y="134" text-anchor="middle" class="small">文本 / 虚拟 ISA</text>
+
+  <rect x="586" y="80" width="150" height="80" rx="10" class="box gray"/>
+  <text x="661" y="110" text-anchor="middle" class="label">ptxas</text>
+  <text x="661" y="134" text-anchor="middle" class="small">PTX 汇编器</text>
+
+  <rect x="768" y="80" width="150" height="80" rx="10" class="box green"/>
+  <text x="843" y="110" text-anchor="middle" class="label">cubin</text>
+  <text x="843" y="134" text-anchor="middle" class="small">架构相关二进制</text>
+
+  <line x1="190" y1="120" x2="218" y2="120" class="arrow"/>
+  <line x1="372" y1="120" x2="400" y2="120" class="arrow"/>
+  <line x1="554" y1="120" x2="582" y2="120" class="arrow"/>
+  <line x1="736" y1="120" x2="764" y2="120" class="arrow"/>
+
+  <text x="204" y="72" text-anchor="middle" class="small">编译</text>
+  <text x="386" y="72" text-anchor="middle" class="small">生成</text>
+  <text x="568" y="72" text-anchor="middle" class="small">汇编</text>
+  <text x="750" y="72" text-anchor="middle" class="small">链接/打包</text>
+
+  <rect x="404" y="232" width="150" height="58" rx="10" class="box gray"/>
+  <text x="479" y="255" text-anchor="middle" class="small">运行时 JIT（可选）</text>
+  <text x="479" y="275" text-anchor="middle" class="small">驱动 / PTX Compiler API</text>
+  <line x1="479" y1="160" x2="479" y2="228" class="dash"/>
+  <text x="492" y="200" class="small">运行期编译</text>
+
+  <rect x="768" y="232" width="150" height="58" rx="10" class="box blue"/>
+  <text x="843" y="266" text-anchor="middle" class="label">GPU 执行</text>
+  <line x1="843" y1="160" x2="843" y2="228" class="arrow"/>
+
+  <text x="40" y="318" class="small">PTX 是文本形式的虚拟 ISA；cubin/SASS 才是架构相关产物。具体命令与选项按实际环境调整。</text>
+</svg>

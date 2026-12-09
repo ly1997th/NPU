@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="560" viewBox="0 0 1100 560">
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+    <path d="M0,0 L0,6 L9,3 z" fill="#5F6368"/>
+  </marker>
+</defs>
+<rect width="1100" height="560" fill="#FFFFFF"/>
+<text x="60" y="52.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="26" fill="#202124" text-anchor="start" style="font-weight:700;opacity:1">IR 页面读法：从 pto.* 操作到语义地图</text>
+<text x="60" y="92.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#5F6368" text-anchor="start" style="opacity:1">先认三个 IR 特征，再按“语法—语义—参数—约束—示例”读；页面地图不等于完整支持矩阵。</text>
+
+<rect x="70" y="130" width="300" height="150" rx="12" fill="#E8F0FE" stroke="#1A73E8" stroke-width="2"/>
+<text x="220.0" y="168.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">特征 1 · DPS</text>
+<text x="220.0" y="196.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="14" fill="#202124" text-anchor="middle" style="opacity:1">结果写入 outs(...)</text>
+<text x="220.0" y="218.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="14" fill="#202124" text-anchor="middle" style="opacity:1">计算/搬运类不返回 SSA 值</text>
+<text x="220.0" y="240.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="14" fill="#202124" text-anchor="middle" style="opacity:1">只有句柄/查询类返回 SSA</text>
+
+<rect x="400" y="130" width="300" height="150" rx="12" fill="#E6F4EA" stroke="#137333" stroke-width="2"/>
+<text x="550.0" y="168.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">特征 2 · 显式类型</text>
+<text x="550.0" y="196.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="14" fill="#202124" text-anchor="middle" style="opacity:1">!pto.tile_buf&lt;...&gt;</text>
+<text x="550.0" y="218.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="14" fill="#202124" text-anchor="middle" style="opacity:1">loc/dtype/rows/cols</text>
+<text x="550.0" y="240.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="14" fill="#202124" text-anchor="middle" style="opacity:1">v_row/v_col/blayout/slayout</text>
+
+<rect x="730" y="130" width="300" height="150" rx="12" fill="#FEF7E0" stroke="#B06000" stroke-width="2"/>
+<text x="880.0" y="168.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">特征 3 · 显式执行域</text>
+<text x="880.0" y="196.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="14" fill="#202124" text-anchor="middle" style="opacity:1">pto.section.cube / vector</text>
+<text x="880.0" y="218.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="14" fill="#202124" text-anchor="middle" style="opacity:1">或 kernel_kind 属性</text>
+<text x="880.0" y="240.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="14" fill="#202124" text-anchor="middle" style="opacity:1">C++ 侧由编译器推断</text>
+
+<line x1="220" y1="288" x2="220" y2="318" stroke="#5F6368" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="550" y1="288" x2="550" y2="318" stroke="#5F6368" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="880" y1="288" x2="880" y2="318" stroke="#5F6368" stroke-width="2" marker-end="url(#arrow)"/>
+
+<rect x="70" y="328" width="960" height="70" rx="12" fill="#F1F3F4" stroke="#5F6368" stroke-width="2"/>
+<text x="550.0" y="358.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">读页顺序：语法 → 语义 → 参数表 → 约束（按代际分小节）→ 示例</text>
+<text x="550.0" y="381.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="14" fill="#5F6368" text-anchor="middle" style="opacity:1">把“操作清单”“类型约束”“代际约束”分开记录；页面没列的组合不能推断为支持。</text>
+
+<rect x="70" y="420" width="460" height="90" rx="12" fill="#FCE8E6" stroke="#C5221F" stroke-width="2"/>
+<text x="300.0" y="450.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">常见错误</text>
+<text x="300.0" y="474.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="14" fill="#202124" text-anchor="middle" style="opacity:1">把 17 个页面当完整指令集</text>
+<text x="300.0" y="496.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="14" fill="#202124" text-anchor="middle" style="opacity:1">静态 v_row 还传 valid_row 操作数</text>
+
+<rect x="570" y="420" width="460" height="90" rx="12" fill="#E8F0FE" stroke="#1A73E8" stroke-width="2"/>
+<text x="800.0" y="450.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="15" fill="#202124" text-anchor="middle" style="font-weight:700;opacity:1">IR 页面与 C++ 页面的覆盖差</text>
+<text x="800.0" y="474.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="14" fill="#202124" text-anchor="middle" style="opacity:1">IR 页面多只列 A2/A3 与 950</text>
+<text x="800.0" y="496.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" font-size="14" fill="#202124" text-anchor="middle" style="opacity:1">C++ 页面可能多出 A6 等分支</text>
+</svg>
