@@ -1,6 +1,6 @@
 # PTO ISA 入门：从 Tile 心智模型到规范溯源
 
-这是一本基于本地 PTO ISA 材料快照编写的中文入门教材。目标读者具备 C/C++ 基础、了解寄存器/内存/指令/并行等基本概念，但不熟悉 Tile 编程、昇腾 NPU、PTO 汇编或 PTO ISA。
+这是一本依据指定版本的 PTO ISA 材料编写的中文入门教材。教材仓库只保存教材与校验工具，外部材料快照由 `.gitignore` 排除，因此从公开仓库直接克隆时这些目录可能不存在。快照的版本、来源、可访问性和待核实项见 [`SOURCE_MANIFEST.md`](SOURCE_MANIFEST.md)。目标读者具备 C/C++ 基础、了解寄存器/内存/指令/并行等基本概念，但不熟悉 Tile 编程、昇腾 NPU、PTO 汇编或 PTO ISA。
 
 ## 版本基线
 
@@ -11,6 +11,11 @@
 | [COMMUNITY] | `../cann-920-pto-isa/` | CANN 9.2.X（版本码 920） |
 
 三套版本体系分别标注，不强行对齐。
+
+## 审校入口
+
+- [`REVIEW_REPORT.md`](REVIEW_REPORT.md)：基于当前可访问材料的审校报告、修改依据、未解决项和验证结果。
+- [`SOURCE_MANIFEST.md`](SOURCE_MANIFEST.md)：原始材料清单及可访问性记录。
 
 ## 全书目录
 
@@ -121,5 +126,5 @@
 
 1. **单一事实源**：术语只在 `appendix/A-术语表.md` 维护；指令索引只在 `appendix/B-指令索引.md`（脚本生成）；来源映射只在 `appendix/D-来源映射.md`。
 2. **改章节先改导航**：章节号或标题变动时，必须同步 `README.md`、`00-导读.md`、`PLAN.md`、`KNOWLEDGE_GRAPH.md`、`appendix/D-来源映射.md`，然后重新运行 `tools/build_merged.py`。
-3. **提交前跑校验**：`python tools/verify.py`，全部通过才能认为改动完整。
+3. **提交前跑校验**：`python tools/verify.py`。缺少被 `.gitignore` 排除的外部快照时，依赖快照的项目会显示 `SKIP`，不能把 `SKIP` 解读为语义已经核验。
 4. **不引入本地材料以外的知识**：材料未覆盖就写"本地材料未覆盖"，并说明需要补充哪一层（见 `00-导读.md` §0.4）。
