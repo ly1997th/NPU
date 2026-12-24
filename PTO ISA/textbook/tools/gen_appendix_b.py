@@ -140,6 +140,14 @@ def ir_page_summary(path):
 
 
 def main():
+    if not os.path.isdir(ISA_DIR):
+        print("ERROR: 缺少外部 LIB 快照目录：%s；请先准备 pto-isa-v9.2.2。" % ISA_DIR,
+              file=sys.stderr)
+        return 2
+    if not os.path.isfile(MANIFEST):
+        print("ERROR: 缺少 manifest：%s；请确认 LIB 快照完整。" % MANIFEST,
+              file=sys.stderr)
+        return 2
     manifest = load_manifest()
     pages = list_pages()
 
