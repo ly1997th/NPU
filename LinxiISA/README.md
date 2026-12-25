@@ -1,31 +1,44 @@
 # LinxiISA 灵犀指令集架构
 
-这里是 NPU 仓库中的 LinxiISA 学习与教材目录。
+这里是 NPU 仓库中的 LinxiISA 学习与教材目录。教材以公开规范站点的 v0.58 架构合约为主线，面向从未系统阅读 ISA 文档的读者。
 
-LinxiISA 是一套面向块执行的指令集架构。它把控制流、执行属性和数据并行关系放进块级模型，让软件可以表达更完整的执行意图，也让硬件能够围绕块进行取指、调度、寄存器管理、Tile 计算和异常恢复。
+LinxiISA 将程序组织为带有边界和属性的块。块把控制流、数据流、执行资源和恢复上下文放在一个架构对象中。学习时应先建立执行模型，再阅读助记符和编码字段。
 
 ## 教材入口
 
-- [LinxiISA 教材总览](textbook/README.md)
-- [第 1 章 从程序到块执行](textbook/01-从程序到块执行.md)
-- [第 2 章 块指令与执行生命周期](textbook/02-块指令与执行生命周期.md)
-- [第 3 章 架构状态与寄存器](textbook/03-架构状态与寄存器.md)
-- [第 4 章 编码、指令族与块类型](textbook/04-编码与指令族.md)
-- [第 5 章 控制流、程序序与异常](textbook/05-控制流程序序与异常.md)
-- [第 6 章 标量、向量、Tile 与数据搬运](textbook/06-标量向量Tile与数据搬运.md)
-- [第 7 章 特权级、中断与系统寄存器](textbook/07-特权级中断与系统寄存器.md)
-- [第 8 章 汇编、工具链与调试](textbook/08-汇编工具链与调试.md)
-- [第 9 章 综合项目与规范溯源](textbook/09-综合项目与规范溯源.md)
+- [教材总览](textbook/README.md)
+- [00 总览与学习路线](textbook/00-总览与学习路线.md)
+- [01 从程序到块执行](textbook/01-从程序到块执行.md)
+- [02 块指令与执行生命周期](textbook/02-块指令与执行生命周期.md)
+- [03 架构状态与寄存器](textbook/03-架构状态与寄存器.md)
+- [04 编码与指令族](textbook/04-编码与指令族.md)
+- [05 控制流、程序序与异常](textbook/05-控制流程序序与异常.md)
+- [06 标量、向量、Tile 与数据搬运](textbook/06-标量向量Tile与数据搬运.md)
+- [07 特权级、中断与系统寄存器](textbook/07-特权级中断与系统寄存器.md)
+- [08 汇编、工具链与调试](textbook/08-汇编工具链与调试.md)
+- [09 综合项目与规范溯源](textbook/09-综合项目与规范溯源.md)
+- [10 v0.58 架构契约](textbook/10-v0.58架构契约.md)
+- [11 从 ISA 到微架构](textbook/11-从ISA到微架构.md)
+- [12 练习参考与核验清单](textbook/12-练习参考与核验清单.md)
 - [术语表](textbook/术语表.md)
+
+## 阅读原则
+
+1. 先确认目标版本，再阅读字段和编码。
+2. 先问一条操作改变了哪些架构状态，再问它由哪个执行单元完成。
+3. 将块头、块体、寄存器、内存、程序序和异常放在同一条执行路径上理解。
+4. 不用其他架构的经验补齐 LinxiISA 没有明确规定的语义。
+5. 机器可读定义与目标版本的规范页面优先于历史文章和实现猜测。
 
 ## 版本与来源
 
-教材以公开站点 [linxisa.github.io](https://linxisa.github.io/) 的结构为入口。站点首页声明，中文页面是英文规范的辅助翻译，发生差异时应以英文规范与机器可读定义为准。阅读时请先确定目标版本，教材中的示例用于建立心智模型，精确字段和编码必须回到对应版本的规范页面核对。
+教材以 [linxisa.github.io](https://linxisa.github.io/) 为主要公开资料入口。v0.58 架构合约页面说明，机器可读的唯一权威来源是 `isa/v0.58/linxisa-v0.58.json` 以及同目录下的状态和发布文件。公共标量、块和 Tile 指令需要与 PTO ISA 0.58 保持一致，LinxISA 额外保留两级向量架构。
 
-## 学习方法
-
-1. 先读教材总览，再按章节顺序学习。
-2. 每章先完成纸面练习，再打开官方页面查证。
-3. 看到指令名称时，同时记录它属于哪个块、读写哪些状态、是否会改变控制流。
-4. 看到版本号时，不要把不同版本的字段、编码和实现约束混在一起。
-5. 最后完成综合项目，用一段小程序走通源码、块头、指令编码、执行状态和异常路径。
+- [v0.58 架构合约](https://linxisa.github.io/architecture/v0.58-architecture-contract/)
+- [总体架构](https://linxisa.github.io/isa/arch/)
+- [块指令定义](https://linxisa.github.io/isa/arch/bisa/)
+- [执行模型](https://linxisa.github.io/isa/arch/execute/)
+- [执行机制](https://linxisa.github.io/isa/arch/executemachine/)
+- [程序序](https://linxisa.github.io/isa/arch/prgorder/)
+- [中断异常](https://linxisa.github.io/isa/arch/exception/)
+- [上游 linx-isa 仓库](https://github.com/LinxISA/linx-isa)
