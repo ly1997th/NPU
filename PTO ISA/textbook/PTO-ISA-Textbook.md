@@ -4,7 +4,7 @@
 > 重新生成：在 `textbook/` 下运行 `python tools/build_merged.py`。
 > 唯一事实源是 `chapters/` 与 `appendix/` 下的分文件。
 
-这是一本基于本地 PTO ISA 材料快照编写的中文入门教材。目标读者具备 C/C++ 基础、了解寄存器/内存/指令/并行等基本概念，但不熟悉 Tile 编程、昇腾 NPU、PTO 汇编或 PTO ISA。
+这是一本依据指定版本的 PTO ISA 材料编写的中文入门教材。教材仓库不携带被 `.gitignore` 排除的外部快照，因此公开仓库克隆后不能仅凭本文件完成全部语义复核。材料的来源、访问状态和待核实项见 `SOURCE_MANIFEST.md`。目标读者具备 C/C++ 基础、了解寄存器/内存/指令/并行等基本概念，但不熟悉 Tile 编程、昇腾 NPU、PTO 汇编或 PTO ISA。
 
 ## 版本基线
 
@@ -10041,7 +10041,7 @@ LEGAL_UNSUPPORTED_TUPLE: tmatmul operand src1 has unsupported tuple
 
 1. **单一事实源**：术语只在 `appendix/A-术语表.md`；指令索引只在 `appendix/B-指令索引.md`（脚本生成）；来源映射只在 `appendix/D-来源映射.md`。
 2. **改章节先改导航**：章节号或标题变动时，同步 `README.md`、`00-导读.md`、`PLAN.md`、`KNOWLEDGE_GRAPH.md`、`appendix/D-来源映射.md`，然后重新运行本脚本。
-3. **提交前跑校验**：`python tools/verify.py`。
-4. **不引入本地材料以外的知识**：材料未覆盖就写"本地材料未覆盖"。
+3. **提交前跑校验**：`python tools/verify.py`。缺少外部快照时，依赖快照的检查显示 `SKIP`，应在准备快照后补跑。
+4. **不引入材料未覆盖的知识**：材料未覆盖就写"本地材料未覆盖"，并在 `REVIEW_REPORT.md` 记录待核实来源。
 
 版本：SPEC `pto-spec-v0.59.1.0`；LIB/MANUAL `pto-isa-v9.2.2`；COMMUNITY `cann-920-pto-isa`（CANN 9.2.X）。

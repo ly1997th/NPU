@@ -7,7 +7,7 @@
 | 层级 | 快照 | 路径 |
 |---|---|---|
 | [SPEC] | pto-spec v0.59.1.0 | `pto-spec-v0.59.1.0/asl/` |
-| [MIRROR] | pto-spec v0.59.1.0 | `pto-spec-v0.59.1.0/docs/`（12 个子目录：`arch`、`block`、`scalar`、`tile`、`virtual-isa`、`ndf`、`status`、`governance`、`development`、`releases`、`site`、`mkdocs`；清单见第 0 章 §0.3.1） |
+| [MIRROR] | pto-spec v0.59.1.0 | `pto-spec-v0.59.1.0/docs/`（教材记录的目录清单见第 0 章 §0.3.1；`site`/`mkdocs` 是否随锁定快照提供需以实际目录核验） |
 | [LIB] | pto-isa v9.2.2 | `pto-isa-v9.2.2/docs/isa/`、`include/` |
 | [MANUAL] | pto-isa v9.2.2 | `pto-isa-v9.2.2/docs/mkdocs/src/manual/` |
 | [COMMUNITY] | CANN 9.2.X（920） | `cann-920-pto-isa/` |
@@ -65,7 +65,7 @@
 5. **事件模型页面缺口**：`docs/coding/Event_zh.md` 不在 LIB 快照内；第 5 章已说明依据与缺口。
 6. **COMMUNITY 覆盖范围**：只包含 920 快照的 4 个编程模型页、2 个接口说明页、17 个 IR 页面；其他代际/章节不在本地材料范围内。
 7. **指令页统计**：`docs/isa/` 顶层 141 个中文页 = 139 个指令页 + README/约定 2 个参考页；`manifest.yaml` 登记 138 条（`TPARTSEL` 未登记）；头文件 134 个唯一 API。附录 B §B.1 已统一说明四个口径。
-8. **规范中文版**：`pto-spec-v0.59.1.0/docs/site/i18n/zh-CN/docusaurus-plugin-content-docs-reference/current/` 下有 960 个中文页面（arch 77 / block 172 / scalar 494 / tile 217），读契约时优先用中文版。
+8. **规范站点页面**：`docs/site` 属于可选的文档站点构建产物，当前公开仓库克隆中未随附锁定快照，页面数量和版本归属待核实。读契约时应以 `[SPEC]` 的 ASL 为准，站点页面只能作为阅读入口。
 9. **MIRROR 的 `tile/model/` 共享模型**（98 页）此前未被本书引用，现已在第 3/6/7B/10/11A/11B 章接入（valid-region、definedness、legality、numeric、memory、state、capacity）。
 10. **LIB `docs/coding/` 缺口**：LIB 页面引用的 `../coding/cpu_sim_zh.md`、`../coding/Event_zh.md` 不在快照内；第 5 章与第 9 章已标注。
 

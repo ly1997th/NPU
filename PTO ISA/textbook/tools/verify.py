@@ -39,6 +39,8 @@ results = []
 
 
 def report(cid, name, ok, detail=""):
+    # ok 可为布尔值，也可为 SKIP。外部快照缺失时跳过依赖检查，
+    # 不把“无法核实”误报为教材内容错误。
     results.append((cid, name, ok, detail))
 
 
@@ -61,6 +63,22 @@ def read(p):
 
 
 # ---------- C1 RAW/WAR ----------
+def check_source_availability():
+    """报告外部快照状态。快照由 .gitignore 排除，缺失时只跳过依赖检查。"""
+    expected = {
+        "SPEC/MIRROR": os.path.join(ROOT, "pto-spec-v0.59.1.0"),
+        "LIB/MANUAL": os.path.join(ROOT, "pto-isa-v9.2.2"),
+        "COMMUNITY": os.path.join(ROOT, "cann-920-pto-isa"),
+    }
+    missing = [name for name, path in expected.items() if not os.path.isdir(path)]
+    if missing:
+        report("C0", "外部材料快照可访问", "SKIP",
+               "缺少：%s。详见 SOURCE_MANIFEST.md；语义核对需先准备对应快照。" % ", ".join(missing))
+    else:
+        report("C0", "外部材料快照可访问", True, "三套外部快照目录均存在")
+
+
+# ---------- C1 RAW/WAR ----------
 def check_raw_war():
     bad = []
     pat = re.compile(r"RAW（读后写）|WAR（写后读）")
@@ -75,12 +93,20 @@ def check_raw_war():
 # ---------- C2 附录 B ----------
 def check_appendix_b():
     path = os.path.join(APPENDIX_DIR, "B-指令索引.md")
+    if not os.path.isdir(ISA_DIR):
+        report("C2", "附录 B 覆盖完整", "SKIP",
+               "源目录不存在：%s。请先准备 pto-isa-v9.2.2 快照。" % ISA_DIR)
+        return
     if not os.path.isfile(path):
         report("C2", "附录 B 存在", False, "文件缺失")
         return
     text = read(path)
     files = set(f[:-len("_zh.md")] for f in os.listdir(ISA_DIR)
                 if f.endswith("_zh.md"))
+    if not files:
+        report("C2", "附录 B 覆盖完整", "SKIP",
+               "源目录存在但没有 *_zh.md 页面，无法验证附录 B 的页面集合。")
+        return
     ref_pages = {"README", "conventions"}
     instr_pages = files - ref_pages
 
@@ -309,6 +335,7 @@ def check_merged(quick):
 
 def main():
     quick = "--quick" in sys.argv
+    check_source_availability()
     check_raw_war()
     check_appendix_b()
     check_chapter_files()
@@ -323,11 +350,11 @@ def main():
     failed = 0
     print("=" * (width + 30))
     for cid, name, ok, detail in results:
-        mark = "PASS" if ok else "FAIL"
+        mark = ok if isinstance(ok, str) else ("PASS" if ok else "FAIL")
         print("[%s] %-4s %s" % (cid, mark, name))
         if detail:
             print("       %s" % detail)
-        if not ok:
+        if ok is False:
             failed += 1
     print("=" * (width + 30))
     print("检查 %d 项，失败 %d 项" % (len(results), failed))
