@@ -2,7 +2,7 @@
 
 - 日期：2026-12-03
 - 状态：阶段 0 材料收集完成；教材第 0–4 章初稿完成；VCS/Verdi license 已修复，最小 VCS/FSDB/Verdi 流程已跑通
-- 目标目录：`RISC-V/`
+- 目标目录：`指令集教材/RISC-V/`
 
 ## 1. 定位
 
@@ -14,8 +14,8 @@
 
 与工作区已有内容的关系：
 
-- 沿用 `PTO ISA/textbook/` 的 `PLAN + README + SOURCE_MAP + GLOSSARY + 固定章节模板` 范式；
-- 沿用 `PTX/PTX官方学习材料清单.md` 的“逐条核验链接、版本、文件头”的纪律；
+- 沿用 `指令集教材/PTO ISA/textbook/` 的 `PLAN + README + SOURCE_MAP + GLOSSARY + 固定章节模板` 范式；
+- 沿用 `指令集教材/PTX/PTX官方学习材料清单.md` 的“逐条核验链接、版本、文件头”的纪律；
 - ISA 契约以 RISC-V 官方 ratified spec 为准，教材只做解释与实现映射；
 - 与 NPU 内容的分工：本目录讲通用处理器微架构，不展开 NPU 数据流/算子。
 
@@ -23,7 +23,7 @@
 
 | 项 | 现状 | 对计划的影响 |
 |---|---|---|
-| `RISC-V/` 目录 | 空 | 从零建立目录与材料基线 |
+| `指令集教材/RISC-V/` 目录 | 空 | 从零建立目录与材料基线 |
 | 工作区范式 | 已有 PTO ISA 教材、PTX 材料清单、博客参考材料 | 复用模板与审计方法，不重复造轮子 |
 | 操作系统 | Windows 11 + WSL2 Ubuntu 22.04 | 采集与仿真放在 WSL 中执行 |
 | GitHub 可达性 | Windows Git Bash 访问 github.com 超时；WSL 内 `git ls-remote` 成功；codeload 极慢且易断 | 材料采集用 `raw.githubusercontent.com` 按固定 commit 拉取精选文件，不依赖完整 tarball/克隆 |

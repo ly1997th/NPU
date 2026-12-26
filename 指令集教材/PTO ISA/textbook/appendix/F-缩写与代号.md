@@ -23,7 +23,7 @@
 | `ADR` | Architecture Decision Record，设计决策记录 | [MIRROR] `docs/status/decisions/` |
 | `META` | COMMUNITY 快照的元数据目录（含 `doc_version_920.json`） | `cann-920-pto-isa/META/` |
 | `SNAPSHOT.json` | 各层快照的版本与 commit 记录 | 各层根目录 |
-| `AGENT_PROMPT.md` | 本地材料的写作约定（层级标记、回答契约） | `PTO ISA/AGENT_PROMPT.md` |
+| `AGENT_PROMPT.md` | 本地材料的写作约定（层级标记、回答契约） | `指令集教材/PTO ISA/AGENT_PROMPT.md` |
 | `PTO_INST` | LIB 接口的宏修饰符，标记"这是一个 PTO 指令接口" | [LIB] 各指令页签名 |
 
 ## F.2 硬件代际与目标代号

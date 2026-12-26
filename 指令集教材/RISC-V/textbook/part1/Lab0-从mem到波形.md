@@ -14,7 +14,7 @@
 
 ```bash
 # 在 WSL 中
-source ${NPU_ROOT}/RISC-V/materials/synopsys_env.sh
+source "${NPU_ROOT}/指令集教材/RISC-V/materials/synopsys_env.sh"
 vcs -ID
 ```
 
@@ -23,7 +23,7 @@ vcs -ID
 ## 2. 认识被测对象
 
 ```bash
-cd ${NPU_ROOT}/RISC-V/materials/historical/basic_rv32s_5260df
+cd "${NPU_ROOT}/指令集教材/RISC-V/materials/historical/basic_rv32s_5260df"
 ls
 ```
 

@@ -75,7 +75,7 @@
 
 - **目标**：能独立说清五层材料的权威关系，并处理本地材料之间的真实冲突。
 - **涉及章节**：第 0 章、第 1 章 §1.4、第 7A 章 §7A.7.1、第 7B 章 §7B.6、第 16 章。
-- **材料**：`PTO ISA/README.md`、各层 `SNAPSHOT.json`、`pto-isa-v9.2.2/docs/mkdocs/src/manual/01-overview_zh.md` §1.4/§1.5、`06-instructions_zh.md` §6.1、`appendix-d-instruction-family-matrix_zh.md` §D.5、`pto-spec-v0.59.1.0/docs/tile/elementwise-tile-tile/arithmetic/TADD.md`。
+- **材料**：`指令集教材/PTO ISA/README.md`、各层 `SNAPSHOT.json`、`pto-isa-v9.2.2/docs/mkdocs/src/manual/01-overview_zh.md` §1.4/§1.5、`06-instructions_zh.md` §6.1、`appendix-d-instruction-family-matrix_zh.md` §D.5、`pto-spec-v0.59.1.0/docs/tile/elementwise-tile-tile/arithmetic/TADD.md`。
 - **任务**：
   1. 把五层材料按"权威从高到低"和"学习顺序"各排一次，说明两次排序为什么不同。
   2. 找出本地材料中关于"逐条指令语义权威"的两处冲突陈述，逐字引用原文。

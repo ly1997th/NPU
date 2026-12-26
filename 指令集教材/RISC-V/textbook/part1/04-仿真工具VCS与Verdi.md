@@ -78,7 +78,7 @@ SCL_HOME   = /home/synopsys/scl/2018.06
 环境脚本：`../materials/synopsys_env.sh`。它设置 `PATH`、`LD_LIBRARY_PATH`、`LM_LICENSE_FILE`，并把 `../materials/bin` 放到 `PATH` 前面。
 
 ```bash
-source ${NPU_ROOT}/RISC-V/materials/synopsys_env.sh
+source "${NPU_ROOT}/指令集教材/RISC-V/materials/synopsys_env.sh"
 vcs -ID          # 确认 VCS 可用
 ```
 

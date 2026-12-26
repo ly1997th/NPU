@@ -209,8 +209,8 @@ pto-spec 的 0.59.x 与 pto-isa 的 9.2.x 属于不同版本体系；本书不�
 | 关键断言 | 层级 | 路径 |
 |---|---|---|
 | 版本基线与 commit | [SPEC]/[LIB] | `pto-spec-v0.59.1.0/SNAPSHOT.json`；`pto-isa-v9.2.2/SNAPSHOT.json` |
-| 材料层级与本地区域 | 本地快照 | `PTO ISA/README.md`、各层 `SNAPSHOT.json` |
-| 回答契约与层级标记 | 本地约定 | `PTO ISA/AGENT_PROMPT.md` |
+| 材料层级与本地区域 | 本地快照 | `指令集教材/PTO ISA/README.md`、各层 `SNAPSHOT.json` |
+| 回答契约与层级标记 | 本地约定 | `指令集教材/PTO ISA/AGENT_PROMPT.md` |
 | 章节顺序与教学主线 | 本书设计 | 本文件与 `textbook/PLAN.md` |
 
 版本：SPEC `pto-spec-v0.59.1.0`；LIB/MANUAL `pto-isa-v9.2.2`；COMMUNITY `cann-920-pto-isa`（CANN 9.2.X）。
@@ -7011,7 +7011,7 @@ graph TD
 
 - **目标**：能独立说清五层材料的权威关系，并处理本地材料之间的真实冲突。
 - **涉及章节**：第 0 章、第 1 章 §1.4、第 7A 章 §7A.7.1、第 7B 章 §7B.6、第 16 章。
-- **材料**：`PTO ISA/README.md`、各层 `SNAPSHOT.json`、`pto-isa-v9.2.2/docs/mkdocs/src/manual/01-overview_zh.md` §1.4/§1.5、`06-instructions_zh.md` §6.1、`appendix-d-instruction-family-matrix_zh.md` §D.5、`pto-spec-v0.59.1.0/docs/tile/elementwise-tile-tile/arithmetic/TADD.md`。
+- **材料**：`指令集教材/PTO ISA/README.md`、各层 `SNAPSHOT.json`、`pto-isa-v9.2.2/docs/mkdocs/src/manual/01-overview_zh.md` §1.4/§1.5、`06-instructions_zh.md` §6.1、`appendix-d-instruction-family-matrix_zh.md` §D.5、`pto-spec-v0.59.1.0/docs/tile/elementwise-tile-tile/arithmetic/TADD.md`。
 - **任务**：
   1. 把五层材料按"权威从高到低"和"学习顺序"各排一次，说明两次排序为什么不同。
   2. 找出本地材料中关于"逐条指令语义权威"的两处冲突陈述，逐字引用原文。
@@ -7256,7 +7256,7 @@ SPEC `pto-spec-v0.59.1.0`；LIB/MANUAL `pto-isa-v9.2.2`；COMMUNITY `cann-920-pt
 | `ADR` | Architecture Decision Record，设计决策记录 | [MIRROR] `docs/status/decisions/` |
 | `META` | COMMUNITY 快照的元数据目录（含 `doc_version_920.json`） | `cann-920-pto-isa/META/` |
 | `SNAPSHOT.json` | 各层快照的版本与 commit 记录 | 各层根目录 |
-| `AGENT_PROMPT.md` | 本地材料的写作约定（层级标记、回答契约） | `PTO ISA/AGENT_PROMPT.md` |
+| `AGENT_PROMPT.md` | 本地材料的写作约定（层级标记、回答契约） | `指令集教材/PTO ISA/AGENT_PROMPT.md` |
 | `PTO_INST` | LIB 接口的宏修饰符，标记"这是一个 PTO 指令接口" | [LIB] 各指令页签名 |
 
 ### F.2 硬件代际与目标代号
